@@ -1,0 +1,363 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:37:18.730007",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\4f54ca7f_Video15_ransomware.mp4",
+    "video_duration": "20.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "7.6s",
+    "frames_analyzed": 4
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 100,
+    "video_summary": "This video contains critical security indicators. The observed activity is strongly consistent with attack patterns. Immediate investigation and response is recommended.\n\nAnalyzed 4 frames, found potential indicators in 1. Potential malware indicators detected - immediate review recommended.",
+    "unique_threats": 3,
+    "total_occurrences": 4,
+    "detected_applications": [],
+    "threat_breakdown": {
+      "malware": 3
+    },
+    "severity_breakdown": {
+      "critical": 3
+    },
+    "safe_frames": 3,
+    "threat_frames": 1
+  },
+  "unique_threats": [
+    {
+      "type": "ransomware_encryption_notice",
+      "name": "Ransomware Encryption Notice",
+      "category": "malware",
+      "severity": "critical",
+      "description": "Detection of ransomware encryption notification",
+      "mitre_technique": "T1486",
+      "occurrences": 2,
+      "first_seen": 10.033333333333333,
+      "last_seen": 10.033333333333333,
+      "timestamp_range": "0:10"
+    },
+    {
+      "type": "decryption_key_offer",
+      "name": "Decryption Key Offer",
+      "category": "malware",
+      "severity": "critical",
+      "description": "Offer to decrypt after payment",
+      "mitre_technique": "T1486",
+      "occurrences": 1,
+      "first_seen": 10.033333333333333,
+      "last_seen": 10.033333333333333,
+      "timestamp_range": "0:10"
+    },
+    {
+      "type": "tor/darkweb_payment",
+      "name": "Tor/Darkweb Payment",
+      "category": "malware",
+      "severity": "critical",
+      "description": "Darkweb payment portal reference",
+      "mitre_technique": "T1486",
+      "occurrences": 1,
+      "first_seen": 10.033333333333333,
+      "last_seen": 10.033333333333333,
+      "timestamp_range": "0:10"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "file_manager",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing file_manager content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_os_desktop",
+        "threat_level": "high",
+        "confidence": 0.2005,
+        "description": "Hacking/penetration testing OS environment detected",
+        "top_scores": {
+          "hacking_os_desktop": 0.1404,
+          "normal_terminal": 0.1104,
+          "code_editor": 0.0913,
+          "hacking_terminal": 0.0875,
+          "normal_application": 0.0748
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0955,
+        "fused_confidence": 0.3005,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.1404,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.03, Pl=0.83, uncertainty=0.80, conflict=0.00",
+          "\u26a0\ufe0f Conflicting Signals \u2014 Human Review Recommended"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "file_manager",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:05. User is viewing file_manager content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "code_editor",
+        "threat_level": "safe",
+        "confidence": 0.3429,
+        "description": "Code editor / development environment",
+        "top_scores": {
+          "code_editor": 0.164,
+          "normal_application": 0.0853,
+          "hacking_os_desktop": 0.0745,
+          "normal_terminal": 0.0586,
+          "hacking_terminal": 0.0509
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "code_editing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:code_editor"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0903,
+        "fused_confidence": 0.4964,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.2025,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.06, Pl=0.43, uncertainty=0.37, conflict=0.03",
+          "\u26a0\ufe0f Conflicting Signals \u2014 Human Review Recommended"
+        ]
+      }
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "timestamp_formatted": "00:10",
+      "content_type": "email",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "ransomware_encryption_notice",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Detection of ransomware encryption notification",
+          "matched_text": "your files have been encrypted",
+          "confidence": 0.95,
+          "mitre_technique": "T1486"
+        },
+        {
+          "type": "ransomware_encryption_notice",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Detection of ransomware encryption notification",
+          "matched_text": "all your files",
+          "confidence": 0.9,
+          "mitre_technique": "T1486"
+        },
+        {
+          "type": "decryption_key_offer",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Offer to decrypt after payment",
+          "matched_text": "decrypt your files",
+          "confidence": 0.9,
+          "mitre_technique": "T1486"
+        },
+        {
+          "type": "tor/darkweb_payment",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Darkweb payment portal reference",
+          "matched_text": "darkweb",
+          "confidence": 0.85,
+          "mitre_technique": "T1486"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:10. Activity strongly suggests ransomware encryption notice behavior. Observed pattern: 'your files have been encrypted'. MITRE reference: T1486. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: your files have been encrypted",
+        "MITRE: T1486",
+        "Pattern: all your files",
+        "MITRE: T1486",
+        "Pattern: decrypt your files",
+        "MITRE: T1486",
+        "Pattern: darkweb",
+        "MITRE: T1486"
+      ],
+      "visual_classification": {
+        "scene_type": "ransomware_screen",
+        "threat_level": "critical",
+        "confidence": 0.9877,
+        "description": "Ransomware lock/warning screen detected",
+        "top_scores": {
+          "ransomware_screen": 0.6877,
+          "hacking_terminal": 0.1184,
+          "hacking_os_desktop": 0.0278,
+          "network_scanner": 0.014,
+          "normal_terminal": 0.0069
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "darkweb"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.8889,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.6367,
+        "confirmation_bonus": 0.1841,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: ransomware_encryption_notice, ransomware_encryption_notice, decryption_key_offer",
+          "Visual analysis: ransomware_screen",
+          "Behavioral patterns: wordlist_loaded",
+          "Cross-modal confirmation boost: +18%",
+          "DS evidence: Bel=0.99, Pl=0.99, uncertainty=0.00, conflict=0.35"
+        ]
+      }
+    },
+    {
+      "timestamp": 15.033333333333333,
+      "timestamp_formatted": "00:15",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:15. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.6639,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.3639,
+          "login_page": 0.0659,
+          "phishing_page": 0.0455,
+          "dark_web": 0.0364,
+          "hacking_terminal": 0.0124
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.782,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.07, uncertainty=0.07, conflict=0.00"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [
+    {
+      "timestamp": 10.033333333333333,
+      "threat": "Ransomware Encryption Notice",
+      "severity": "critical",
+      "indicator": "your files have been encrypted",
+      "mitre": "T1486"
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "threat": "Ransomware Encryption Notice",
+      "severity": "critical",
+      "indicator": "all your files",
+      "mitre": "T1486"
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "threat": "Decryption Key Offer",
+      "severity": "critical",
+      "indicator": "decrypt your files",
+      "mitre": "T1486"
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "threat": "Tor/Darkweb Payment",
+      "severity": "critical",
+      "indicator": "darkweb",
+      "mitre": "T1486"
+    }
+  ],
+  "recommendations": [
+    "CRITICAL: Malware activity detected. Immediately isolate the system and perform full antivirus scan."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 3,
+    "unique_action_types": 3,
+    "action_breakdown": {
+      "code_editing": 1,
+      "wordlist_loaded": 1,
+      "normal_browsing": 1
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.31285513734817505
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "high",
+    "overall_risk_score": 0.7889,
+    "fused_confidence": 0.6447,
+    "modality_contributions": {
+      "ocr": 0.25,
+      "visual": 0.2573,
+      "behavioral": 0.1644
+    },
+    "modality_agreement": 0.5342,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 1,
+    "text_threats_detected": 1,
+    "fusion_summary": "Multi-modal fusion analysis detected HIGH risk level (score: 79%) across 4 frames. 1 frames flagged as suspicious. Contributing signals: text patterns (25%), visual analysis (26%), behavioral patterns (16%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

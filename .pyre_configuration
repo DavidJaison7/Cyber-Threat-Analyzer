@@ -1,0 +1,14 @@
+{
+    "site_package_search_strategy": "all",
+    "search_path": [
+        ".",
+        "C:/Users/David jason/AppData/Local/Programs/Python/Python311/Lib/site-packages"
+    ],
+    "source_directories": [
+        "."
+    ],
+    "binary": "pyre",
+    "typeshed": null,
+    "workers": 1,
+    "strict": false
+}

@@ -1,0 +1,305 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:36:31.112784",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\46c8f23c_Video14_social_engineering.mp4",
+    "video_duration": "20.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "8.2s",
+    "frames_analyzed": 4
+  },
+  "summary": {
+    "overall_risk_level": "LOW",
+    "risk_score": 28,
+    "video_summary": "This video appears to show normal activity. The user is performing routine tasks without any suspicious indicators. No concerning patterns were detected during the analysis.\n\nAll 4 analyzed frames showed normal user activity.",
+    "unique_threats": 0,
+    "total_occurrences": 0,
+    "detected_applications": [],
+    "threat_breakdown": {},
+    "severity_breakdown": {},
+    "safe_frames": 4,
+    "threat_frames": 0
+  },
+  "unique_threats": [],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:00. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.3083,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.1607,
+          "browser": 0.0968,
+          "dark_web": 0.0869,
+          "phishing_page": 0.077,
+          "ransomware_screen": 0.0638
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0366,
+        "fused_confidence": 0.7015,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0617,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.9733,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.02, Pl=0.24, uncertainty=0.21, conflict=0.02"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.033333333333333,
+      "timestamp_formatted": "00:02",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:02. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.3291,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.1671,
+          "phishing_page": 0.0862,
+          "dark_web": 0.084,
+          "hacking_os_desktop": 0.0653,
+          "browser": 0.0631
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0377,
+        "fused_confidence": 0.7115,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0658,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.9692,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.02, Pl=0.23, uncertainty=0.21, conflict=0.02"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "security alert",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "tech_support_scam",
+          "category": "social_engineering",
+          "severity": "medium",
+          "description": "Technical support scam",
+          "matched_text": "microsoft support",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "urgency_manipulation",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Urgency-based social engineering",
+          "matched_text": "immediate",
+          "confidence": 0.7,
+          "mitre_technique": "T1566"
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:05. Activity may warrant review: Account Threat. Observed indicator: 'security alert'. Confidence: 75%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: security alert",
+        "MITRE: T1566",
+        "Pattern: microsoft support",
+        "MITRE: T1566",
+        "Pattern: immediate",
+        "MITRE: T1566"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.4285,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.2656,
+          "hacking_os_desktop": 0.1842,
+          "hacking_terminal": 0.101,
+          "network_scanner": 0.0474,
+          "normal_desktop": 0.04
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2824,
+        "fused_confidence": 0.6428,
+        "risk_level": "low",
+        "ocr_score": 0.4575,
+        "visual_score": 0.0,
+        "behavioral_score": 0.135,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: account_threat, tech_support_scam, urgency_manipulation",
+          "DS evidence: Bel=0.17, Pl=0.28, uncertainty=0.11, conflict=0.15"
+        ]
+      }
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "timestamp_formatted": "00:10",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:10. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.7402,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.4402,
+          "browser": 0.1232,
+          "code_editor": 0.0547,
+          "normal_desktop": 0.0366,
+          "hacking_terminal": 0.0306
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0506,
+        "fused_confidence": 0.6951,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.135,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.02, Pl=0.17, uncertainty=0.15, conflict=0.04"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "No threats detected. Continue following security best practices."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 4,
+    "unique_action_types": 2,
+    "action_breakdown": {
+      "terminal_open": 2,
+      "file_download": 2
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.0
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "low",
+    "overall_risk_score": 0.2282,
+    "fused_confidence": 0.6877,
+    "modality_contributions": {
+      "ocr": 0.1319,
+      "visual": 0.0319,
+      "behavioral": 0.0675
+    },
+    "modality_agreement": 0.6106,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 0,
+    "text_threats_detected": 1,
+    "fusion_summary": "Multi-modal fusion analysis detected LOW risk level (score: 23%) across 4 frames. 1 frames flagged as suspicious. Contributing signals: text patterns (13%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

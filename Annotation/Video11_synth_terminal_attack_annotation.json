@@ -1,0 +1,37 @@
+{
+  "video": "Video11_synth_terminal_attack.mp4",
+  "duration_s": 20,
+  "annotations": [
+    {
+      "threat_type": "exploit",
+      "label": "Exploit",
+      "segments": [
+        {
+          "start": 13.26,
+          "end": 19.21
+        }
+      ]
+    },
+    {
+      "threat_type": "data_theft",
+      "label": "Data Theft",
+      "segments": [
+        {
+          "start": 17.32,
+          "end": 20
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0,
+      "end": 12.21
+    }
+  ],
+  "threat_types_present": [
+    "exploit",
+    "data_theft"
+  ],
+  "total_segments": 3
+}

@@ -1,0 +1,346 @@
+{
+    "keylogger": {
+        "patterns": [
+            "pynput\\.keyboard",
+            "keyboard\\.on_press",
+            "keyboard\\.on_release",
+            "GetAsyncKeyState",
+            "SetWindowsHookEx",
+            "WH_KEYBOARD",
+            "keylogger",
+            "log_keys",
+            "keystroke",
+            "keyboard\\.Listener",
+            "CGEventTapCreate",
+            "NSEvent.addGlobalMonitorForEvents"
+        ],
+        "severity": "high",
+        "description": "Keylogger script detected - captures keystrokes"
+    },
+    "reverse_shell": {
+        "patterns": [
+            "socket\\.connect\\s*\\(",
+            "subprocess\\.Popen.*shell.*True",
+            "nc\\s+-e",
+            "netcat.*-e",
+            "/bin/bash.*-i",
+            "bash.*-i.*>&.*/dev/tcp",
+            "powershell.*-nop.*-c",
+            "Invoke-Expression",
+            "IEX\\s*\\(",
+            "reverse.*shell",
+            "msfvenom",
+            "metasploit",
+            "bind.*shell",
+            "perl.*-e.*socket",
+            "ruby.*-rsocket",
+            "php.*fsockopen"
+        ],
+        "severity": "critical",
+        "description": "Reverse shell detected - allows remote access"
+    },
+    "payload_downloader": {
+        "patterns": [
+            "urllib\\.request\\.urlretrieve",
+            "wget.*http",
+            "curl.*http.*\\|.*bash",
+            "curl.*http.*\\|.*sh",
+            "Invoke-WebRequest",
+            "DownloadFile\\s*\\(",
+            "DownloadString\\s*\\(",
+            "certutil.*-urlcache",
+            "bitsadmin.*/transfer",
+            "requests\\.get.*\\.content",
+            "Start-BitsTransfer",
+            "aria2c.*http"
+        ],
+        "severity": "high",
+        "description": "Payload downloader - downloads and possibly executes malicious content"
+    },
+    "credential_harvester": {
+        "patterns": [
+            "getpass\\.getpass",
+            "password\\s*=\\s*input",
+            "input.*password",
+            "input.*passwd",
+            "credentials",
+            "mimikatz",
+            "sekurlsa",
+            "lsadump",
+            "hashdump",
+            "creds.*dump",
+            "LaZagne",
+            "browser.*password",
+            "extract.*credentials",
+            "steal.*password",
+            "dump.*hash"
+        ],
+        "severity": "high",
+        "description": "Credential harvester - steals passwords or credentials"
+    },
+    "destructive_command": {
+        "patterns": [
+            "rm\\s+-rf\\s+/",
+            "rm\\s+-rf\\s+\\*",
+            "del\\s+/f\\s+/s\\s+/q",
+            "format\\s+c:",
+            "mkfs\\.",
+            "dd\\s+if=/dev/zero",
+            ":(){ :|:& };:",
+            "fork\\s*bomb",
+            "diskpart.*clean",
+            "cipher\\s+/w",
+            "shred\\s+-",
+            "wipe\\s+-"
+        ],
+        "severity": "critical",
+        "description": "Destructive command - may cause data loss or system damage"
+    },
+    "encoded_payload": {
+        "patterns": [
+            "base64.*-d",
+            "base64\\.b64decode",
+            "powershell.*-enc",
+            "powershell.*-encodedcommand",
+            "eval\\s*\\(.*base64",
+            "exec\\s*\\(.*decode",
+            "fromCharCode",
+            "String\\.fromCharCode",
+            "atob\\s*\\(",
+            "unescape\\s*\\("
+        ],
+        "severity": "medium",
+        "description": "Encoded payload - obfuscated code execution"
+    },
+    "data_exfiltration": {
+        "patterns": [
+            "exfil",
+            "upload.*sensitive",
+            "send.*data.*remote",
+            "ftp.*put",
+            "scp.*@",
+            "POST.*/api/data",
+            "curl.*-d.*@",
+            "smuggle.*data",
+            "covert.*channel"
+        ],
+        "severity": "high",
+        "description": "Data exfiltration attempt - sending data to external server"
+    },
+    "privilege_escalation": {
+        "patterns": [
+            "sudo\\s+su",
+            "sudo\\s+-i",
+            "runas\\s+/user",
+            "privilege.*escalat",
+            "SeDebugPrivilege",
+            "setuid",
+            "doas\\s+",
+            "pkexec",
+            "polkit",
+            "CVE-.*privilege"
+        ],
+        "severity": "medium",
+        "description": "Privilege escalation attempt"
+    },
+    "ransomware_behavior": {
+        "patterns": [
+            "encrypt.*files",
+            "ransom.*note",
+            "bitcoin.*wallet",
+            "pay.*ransom",
+            "your.*files.*encrypted",
+            "decrypt.*key",
+            "cryptolocker",
+            "wannacry",
+            "locky",
+            "ryuk",
+            "all.*files.*locked",
+            "send.*bitcoin",
+            "tor.*onion.*pay",
+            "\\.encrypted",
+            "\\.locked",
+            "\\.crypto"
+        ],
+        "severity": "critical",
+        "description": "Ransomware activity detected - files may be encrypted for ransom"
+    },
+    "social_engineering": {
+        "patterns": [
+            "tech.*support.*call",
+            "microsoft.*support",
+            "your.*computer.*infected",
+            "call.*this.*number",
+            "remote.*access.*allow",
+            "teamviewer.*install",
+            "anydesk.*install",
+            "grant.*access",
+            "share.*screen",
+            "give.*control"
+        ],
+        "severity": "high",
+        "description": "Social engineering attempt - manipulating user to grant access"
+    },
+    "insider_threat": {
+        "patterns": [
+            "copy.*confidential",
+            "export.*customer.*data",
+            "download.*database",
+            "backup.*to.*usb",
+            "email.*attachment.*sensitive",
+            "upload.*company.*data",
+            "transfer.*proprietary",
+            "steal.*trade.*secret",
+            "competitor.*send"
+        ],
+        "severity": "high",
+        "description": "Insider threat behavior - unauthorized data access or transfer"
+    },
+    "policy_violation": {
+        "patterns": [
+            "torrent",
+            "pirate",
+            "crack.*software",
+            "keygen",
+            "warez",
+            "nulled",
+            "bypass.*license",
+            "proxy.*unblock",
+            "vpn.*bypass.*firewall",
+            "gambling.*site",
+            "adult.*content",
+            "bypass.*filter"
+        ],
+        "severity": "medium",
+        "description": "Policy violation detected - unauthorized software or content access"
+    },
+    "cybercrime_preparation": {
+        "patterns": [
+            "darkweb",
+            "dark.*web",
+            "tor.*browser",
+            "onion.*site",
+            "buy.*exploit",
+            "zero.*day.*purchase",
+            "malware.*for.*sale",
+            "botnet.*rent",
+            "ddos.*service",
+            "carding",
+            "credit.*card.*dump",
+            "fullz",
+            "cvv.*shop"
+        ],
+        "severity": "critical",
+        "description": "Cybercrime preparation activity - accessing illegal services or content"
+    },
+    "digital_fraud": {
+        "patterns": [
+            "fake.*invoice",
+            "wire.*transfer.*urgent",
+            "change.*bank.*account",
+            "ceo.*request.*transfer",
+            "business.*email.*compromise",
+            "bec.*attack",
+            "invoice.*fraud",
+            "payment.*redirect",
+            "vendor.*account.*change",
+            "cryptocurrency.*scam",
+            "pump.*dump"
+        ],
+        "severity": "high",
+        "description": "Digital fraud attempt - financial manipulation or scam"
+    },
+    "fake_login_page": {
+        "patterns": [
+            "login.*form.*action",
+            "password.*type.*text",
+            "credentials.*post",
+            "signin.*fake",
+            "login.*php\\?",
+            "form.*method.*post.*password",
+            "input.*name.*password",
+            "harvester.*page"
+        ],
+        "severity": "high",
+        "description": "Fake login page detected - credential phishing attempt"
+    },
+    "url_protocol_abuse": {
+        "patterns": [
+            "javascript:",
+            "data:text/html",
+            "data:application",
+            "file:///",
+            "about:blank",
+            "blob:",
+            "view-source:",
+            "chrome-extension://",
+            "moz-extension://"
+        ],
+        "severity": "medium",
+        "description": "URL/Protocol abuse - potentially malicious URL scheme"
+    },
+    "command_injection": {
+        "patterns": [
+            ";\\s*ls\\s",
+            ";\\s*cat\\s",
+            ";\\s*id\\s*;",
+            "\\|\\s*/bin/",
+            "`.*`",
+            "\\$\\(.*\\)",
+            "&&\\s*rm",
+            "\\|\\|\\s*wget",
+            "os\\.system\\s*\\(",
+            "subprocess\\.call"
+        ],
+        "severity": "high",
+        "description": "Command injection attempt - executing system commands through input"
+    },
+    "cryptocurrency_mining": {
+        "patterns": [
+            "coinhive",
+            "cryptonight",
+            "xmrig",
+            "minergate",
+            "cryptominer",
+            "stratum\\+tcp",
+            "mining.*pool",
+            "hashrate",
+            "cryptocurrency.*mine"
+        ],
+        "severity": "medium",
+        "description": "Cryptocurrency mining detected - unauthorized resource usage"
+    },
+    "network_reconnaissance": {
+        "patterns": [
+            "nmap\\s+",
+            "masscan",
+            "port.*scan",
+            "network.*enum",
+            "arp\\s+-a",
+            "netstat\\s+-",
+            "ipconfig\\s+/all",
+            "ifconfig\\s+-a",
+            "whois\\s+",
+            "dig\\s+",
+            "nslookup"
+        ],
+        "severity": "medium",
+        "description": "Network reconnaissance - scanning or enumerating network resources"
+    },
+    "persistence_mechanism": {
+        "patterns": [
+            "HKEY.*Run",
+            "registry.*startup",
+            "crontab\\s+-",
+            "systemd.*enable",
+            "launchd.*plist",
+            "Task.*Scheduler",
+            "schtasks\\s+/create",
+            "startup.*folder",
+            "autorun",
+            "persistence"
+        ],
+        "severity": "high",
+        "description": "Persistence mechanism - malware attempting to survive reboot"
+    }
+}

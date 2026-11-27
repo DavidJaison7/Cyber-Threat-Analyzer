@@ -1,0 +1,1149 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:04:50.346920",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\27ca4d4d_Video04_BruteForce.mp4",
+    "video_duration": "20.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "20.9s",
+    "frames_analyzed": 9
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 100,
+    "video_summary": "This video contains critical security indicators. The observed activity is strongly consistent with attack patterns. Immediate investigation and response is recommended.\n\nAnalyzed 9 frames, found potential indicators in 9.",
+    "unique_threats": 3,
+    "total_occurrences": 16,
+    "detected_applications": [
+      "Reddit"
+    ],
+    "threat_breakdown": {
+      "network_attack": 3
+    },
+    "severity_breakdown": {
+      "critical": 3
+    },
+    "safe_frames": 0,
+    "threat_frames": 9
+  },
+  "unique_threats": [
+    {
+      "type": "hydra_tool",
+      "name": "Hydra Tool",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Network brute force tool detected",
+      "mitre_technique": "T1110",
+      "occurrences": 9,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 19.033333333333335,
+      "timestamp_range": "0:00-0:19"
+    },
+    {
+      "type": "login_attempt_spray",
+      "name": "Login Attempt Spray",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Multiple login attempt pattern",
+      "mitre_technique": "T1110",
+      "occurrences": 5,
+      "first_seen": 5.033333333333333,
+      "last_seen": 19.033333333333335,
+      "timestamp_range": "0:05-0:19"
+    },
+    {
+      "type": "password_wordlist",
+      "name": "Password Wordlist",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Password wordlist for brute force",
+      "mitre_technique": "T1110",
+      "occurrences": 2,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 0.03333333333333333,
+      "timestamp_range": "0:00"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "social_media (Reddit)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "password_wordlist",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Password wordlist for brute force",
+          "matched_text": "wordlist",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "password_wordlist",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Password wordlist for brute force",
+          "matched_text": "rockyou",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:00. Activity strongly suggests password wordlist behavior. Observed pattern: 'wordlist'. MITRE reference: T1110. Confidence: 85%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: wordlist",
+        "MITRE: T1110",
+        "Pattern: rockyou",
+        "MITRE: T1110",
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.3352,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.2066,
+          "hacking_terminal": 0.1423,
+          "dark_web": 0.1028,
+          "hacking_os_desktop": 0.0571,
+          "network_scanner": 0.0308
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "target:"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "wordlist"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "rce"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 0.8758,
+        "risk_level": "critical",
+        "ocr_score": 0.9892,
+        "visual_score": 0.0,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.6408,
+        "confirmation_bonus": 0.1231,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: password_wordlist, password_wordlist, hydra_tool",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +12%",
+          "DS evidence: Bel=0.87, Pl=0.88, uncertainty=0.01, conflict=0.32"
+        ]
+      }
+    },
+    {
+      "timestamp": 3.033333333333333,
+      "timestamp_formatted": "00:03",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:03. Activity strongly suggests hydra tool behavior. Observed pattern: 'hydra'. MITRE reference: T1110. Confidence: 85%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.2882,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.213,
+          "normal_terminal": 0.1754,
+          "dark_web": 0.0811,
+          "hacking_os_desktop": 0.0715,
+          "network_scanner": 0.0621
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] dmin:passwcrd123"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.8505,
+        "fused_confidence": 0.8568,
+        "risk_level": "critical",
+        "ocr_score": 0.8075,
+        "visual_score": 0.2594,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.2742,
+        "confirmation_bonus": 0.0956,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: hydra_tool",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +10%",
+          "DS evidence: Bel=0.77, Pl=0.79, uncertainty=0.02, conflict=0.34"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "login_attempt_spray",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Multiple login attempt pattern",
+          "matched_text": "attempt] 300: dmin:passwcrd123 failed [attempt] 301 dmin:admin ~> failed [attempt] 302: dmin:letmein -> failed [status] 312/10000 passwords tested (3.1",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:05. Activity strongly suggests login attempt spray behavior. Observed pattern: 'attempt] 300: dmin:passwcrd123 failed [attempt] 30'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: attempt] 300: dmin:passwcrd123 failed [attempt] 30",
+        "MITRE: T1110",
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6218,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3218,
+          "normal_terminal": 0.138,
+          "dark_web": 0.0928,
+          "hacking_os_desktop": 0.0611,
+          "network_scanner": 0.0514
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 300: dmin:passwc"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.5596,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.7064,
+        "confirmation_bonus": 0.192,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: login_attempt_spray, hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +19%",
+          "DS evidence: Bel=0.97, Pl=0.98, uncertainty=0.00, conflict=0.33"
+        ]
+      }
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "timestamp_formatted": "00:07",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:07. Activity strongly suggests hydra tool behavior. Observed pattern: 'hydra'. MITRE reference: T1110. Confidence: 85%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6693,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3693,
+          "normal_terminal": 0.115,
+          "network_scanner": 0.1084,
+          "hacking_os_desktop": 0.0441,
+          "dark_web": 0.0432
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 600: dmin:passwc"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.9903,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.8075,
+        "visual_score": 0.6024,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.8632,
+        "confirmation_bonus": 0.2096,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +21%",
+          "DS evidence: Bel=0.83, Pl=0.84, uncertainty=0.01, conflict=0.35"
+        ]
+      }
+    },
+    {
+      "timestamp": 9.033333333333333,
+      "timestamp_formatted": "00:09",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "login_attempt_spray",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Multiple login attempt pattern",
+          "matched_text": "attempt] 900: dmin:passwcrd123 ~> failed [attempt] 901 dmin:admin ~> failed [attempt] 902: dmin:le tmein ~> failed [attempt] 903: admin:dragon ~> failed [attempt] 904: dmin:mas failed [attempt] 905: dminqwerty failed [attempt] 906: dmin:akc123 failed [status] 912/10000 passwords tested (9.1",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:09. Activity strongly suggests login attempt spray behavior. Observed pattern: 'attempt] 900: dmin:passwcrd123 ~> failed [attempt]'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: attempt] 900: dmin:passwcrd123 ~> failed [attempt]",
+        "MITRE: T1110",
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6852,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3852,
+          "normal_terminal": 0.139,
+          "network_scanner": 0.0772,
+          "hacking_os_desktop": 0.0523,
+          "dark_web": 0.033
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 900: dmin:passwc"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.6167,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.7445,
+        "confirmation_bonus": 0.1963,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: login_attempt_spray, hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +20%",
+          "DS evidence: Bel=0.98, Pl=0.98, uncertainty=0.00, conflict=0.33"
+        ]
+      }
+    },
+    {
+      "timestamp": 11.033333333333333,
+      "timestamp_formatted": "00:11",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "login_attempt_spray",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Multiple login attempt pattern",
+          "matched_text": "attempt] 200: dmin:passwcrd123 ~> failed [attempt] 201 dmin:admin ~> failed [attempt] 202: dmin:letmein ~> failed [attempt] 203: dmin:dragon ~> failed [attempt] 204: dmin:master failed [attempt] 205: dmin:qwerty failed [attempt] 206: dmin:abc123 failed [attempt] 207: dmin:mcnkey failed [attempt] 208: dmin:shadow failed [status] 1212/10000 passwords tested (12.1",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:11. Activity strongly suggests login attempt spray behavior. Observed pattern: 'attempt] 200: dmin:passwcrd123 ~> failed [attempt]'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: attempt] 200: dmin:passwcrd123 ~> failed [attempt]",
+        "MITRE: T1110",
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6055,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3055,
+          "normal_terminal": 0.132,
+          "network_scanner": 0.12,
+          "hacking_os_desktop": 0.051,
+          "dark_web": 0.0173
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 200: dmin:passwc"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.545,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.6966,
+        "confirmation_bonus": 0.1909,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: login_attempt_spray, hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +19%",
+          "DS evidence: Bel=0.97, Pl=0.97, uncertainty=0.00, conflict=0.33"
+        ]
+      }
+    },
+    {
+      "timestamp": 13.033333333333333,
+      "timestamp_formatted": "00:13",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:13. Activity strongly suggests hydra tool behavior. Observed pattern: 'hydra'. MITRE reference: T1110. Confidence: 85%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.517,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.2949,
+          "normal_terminal": 0.1838,
+          "network_scanner": 0.1039,
+          "hacking_os_desktop": 0.0493,
+          "dark_web": 0.017
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 500: dmin:passwc"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.9651,
+        "fused_confidence": 0.9829,
+        "risk_level": "critical",
+        "ocr_score": 0.8075,
+        "visual_score": 0.4653,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.7719,
+        "confirmation_bonus": 0.1993,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +20%",
+          "DS evidence: Bel=0.79, Pl=0.81, uncertainty=0.01, conflict=0.35"
+        ]
+      }
+    },
+    {
+      "timestamp": 17.033333333333335,
+      "timestamp_formatted": "00:17",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "login_attempt_spray",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Multiple login attempt pattern",
+          "matched_text": "attempt] 2100: dmin:passwcrd123 ~> failed [attempt] 2101 dmin:admin ~> failed [attempt] 2102: dmin:letmein ~> failed [attempt] 2103: dmin:dragon ~> failed [attempt] 2104: dmin:master failed [attempt] 05: dmin:qwerty failed [attempt] 2106: dmin:abc123 failed [attempt] 2107: dmin:mcnkey ~> failed [attempt] 2108: dmin:shadow ~> failed [attempt] 2109: dmin:1 23456 failed [attempt] 2110: dmin:trustno failed [22][ssh] host: 92.168.1.50 login: admin password: iloveycu [status_ attack finished valid passwcrd fcundl [+] valid passwcrd fcund in 2100 attempts [status] 2112/10000 passwcrds tested (21.1",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:17. Activity strongly suggests login attempt spray behavior. Observed pattern: 'attempt] 2100: dmin:passwcrd123 ~> failed [attempt'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: attempt] 2100: dmin:passwcrd123 ~> failed [attempt",
+        "MITRE: T1110",
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6023,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3023,
+          "normal_terminal": 0.1464,
+          "network_scanner": 0.1192,
+          "hacking_os_desktop": 0.0546,
+          "dark_web": 0.0157
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 2100: dmin:passw"
+        },
+        {
+          "action_type": "credentials_visible",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "password:"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.5421,
+        "behavioral_score": 0.7,
+        "modality_agreement": 0.6947,
+        "confirmation_bonus": 0.1907,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: login_attempt_spray, hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +19%",
+          "DS evidence: Bel=0.98, Pl=0.98, uncertainty=0.00, conflict=0.30"
+        ]
+      }
+    },
+    {
+      "timestamp": 19.033333333333335,
+      "timestamp_formatted": "00:19",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "login_attempt_spray",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Multiple login attempt pattern",
+          "matched_text": "attempt] 2400: dmin:passwcrd123 ~> failed [attempt] 2401 dmin:admin ~> failed [attempt] 2402: dmin:letmein ~> failed [attempt] 2403: dmin:dragon ~> failed [attempt] 2404: dmin:master failed [attempt] 2405: dmin:qwerty failed [attempt] 2406: dmin:abc123 failed [attempt] 2407: dmin:mcnkey ~> failed [attempt] 2408: dmin:shadow ~> failed [attempt] 2409: dmin:1 23456 failed [attempt] 2410: dmin:trustno failed [22][ssh] host: 92.168.1.50 login: admin password: iloveycu [status attack finished valid passwcrd fcundl [+] valid passwcrd fcund in 2400 attempts [status] 2412/10000 passwcrds tested (24.1",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "hydra_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Network brute force tool detected",
+          "matched_text": "hydra",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:19. Activity strongly suggests login attempt spray behavior. Observed pattern: 'attempt] 2400: dmin:passwcrd123 ~> failed [attempt'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: attempt] 2400: dmin:passwcrd123 ~> failed [attempt",
+        "MITRE: T1110",
+        "Pattern: hydra",
+        "MITRE: T1110"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6086,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3086,
+          "normal_terminal": 0.157,
+          "network_scanner": 0.1167,
+          "hacking_os_desktop": 0.0526,
+          "dark_web": 0.0174
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "hydra"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "192.168.1.50"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": ".txt ssh://192.168.1.50 [attempt] 2400: dmin:passw"
+        },
+        {
+          "action_type": "credentials_visible",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "password:"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.5477,
+        "behavioral_score": 0.7,
+        "modality_agreement": 0.6985,
+        "confirmation_bonus": 0.1911,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: login_attempt_spray, hydra_tool",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +19%",
+          "DS evidence: Bel=0.98, Pl=0.98, uncertainty=0.00, conflict=0.30"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [
+    {
+      "timestamp": 0.03333333333333333,
+      "threat": "Password Wordlist",
+      "severity": "critical",
+      "indicator": "wordlist",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 0.03333333333333333,
+      "threat": "Password Wordlist",
+      "severity": "critical",
+      "indicator": "rockyou",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 0.03333333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 3.033333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "threat": "Login Attempt Spray",
+      "severity": "critical",
+      "indicator": "attempt] 300: dmin:passwcrd123 failed [attempt] 301 dmin:admin ~> failed [attempt] 302: dmin:letmein",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 9.033333333333333,
+      "threat": "Login Attempt Spray",
+      "severity": "critical",
+      "indicator": "attempt] 900: dmin:passwcrd123 ~> failed [attempt] 901 dmin:admin ~> failed [attempt] 902: dmin:le t",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 9.033333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 11.033333333333333,
+      "threat": "Login Attempt Spray",
+      "severity": "critical",
+      "indicator": "attempt] 200: dmin:passwcrd123 ~> failed [attempt] 201 dmin:admin ~> failed [attempt] 202: dmin:letm",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 11.033333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 13.033333333333333,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 17.033333333333335,
+      "threat": "Login Attempt Spray",
+      "severity": "critical",
+      "indicator": "attempt] 2100: dmin:passwcrd123 ~> failed [attempt] 2101 dmin:admin ~> failed [attempt] 2102: dmin:l",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 17.033333333333335,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 19.033333333333335,
+      "threat": "Login Attempt Spray",
+      "severity": "critical",
+      "indicator": "attempt] 2400: dmin:passwcrd123 ~> failed [attempt] 2401 dmin:admin ~> failed [attempt] 2402: dmin:l",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 19.033333333333335,
+      "threat": "Hydra Tool",
+      "severity": "critical",
+      "indicator": "hydra",
+      "mitre": "T1110"
+    }
+  ],
+  "recommendations": [
+    "HIGH: Network-based attack detected. Review firewall logs and check for unauthorized connections."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 48,
+    "unique_action_types": 7,
+    "action_breakdown": {
+      "terminal_open": 9,
+      "tool_loaded": 9,
+      "target_entered": 9,
+      "wordlist_loaded": 9,
+      "exploit_launched": 1,
+      "file_download": 9,
+      "credentials_visible": 2
+    },
+    "sequences_detected": 5,
+    "sequences": [
+      {
+        "name": "Brute Force Attack Sequence",
+        "severity": "critical",
+        "confidence": 0.9011,
+        "time_span": "17.0s",
+        "steps_matched": 4,
+        "mitre": [
+          "T1110",
+          "T1110.001",
+          "T1110.003"
+        ]
+      },
+      {
+        "name": "Privilege Escalation Sequence",
+        "severity": "critical",
+        "confidence": 0.6333,
+        "time_span": "0.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1068",
+          "T1548"
+        ]
+      },
+      {
+        "name": "Network Reconnaissance Sequence",
+        "severity": "high",
+        "confidence": 0.6333,
+        "time_span": "0.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1046",
+          "T1595",
+          "T1190"
+        ]
+      },
+      {
+        "name": "Malware Deployment Sequence",
+        "severity": "high",
+        "confidence": 0.6125,
+        "time_span": "0.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1204",
+          "T1059"
+        ]
+      },
+      {
+        "name": "Data Exfiltration Sequence",
+        "severity": "high",
+        "confidence": 0.56,
+        "time_span": "17.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1041",
+          "T1567",
+          "T1048"
+        ]
+      }
+    ],
+    "behavioral_threat_score": 0.7450329624389649
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 1.0,
+    "fused_confidence": 0.9684,
+    "modality_contributions": {
+      "ocr": 0.9346,
+      "visual": 0.4598,
+      "behavioral": 0.6456
+    },
+    "modality_agreement": 0.6768,
+    "attack_sequences_detected": 5,
+    "visual_threats_detected": 7,
+    "text_threats_detected": 9,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 100%) across 9 frames. 9 frames flagged as suspicious. Contributing signals: text patterns (93%), visual analysis (46%), behavioral patterns (65%). Temporal analysis detected 5 attack sequence(s), indicating coordinated malicious activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.3,
+      "novelty_features": true
+    }
+  }
+}

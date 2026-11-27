@@ -1,0 +1,401 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:21:53.710816",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\0c543a6a_Video06_synth_insider_threat.mp4",
+    "video_duration": "15.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "9.2s",
+    "frames_analyzed": 6
+  },
+  "summary": {
+    "overall_risk_level": "LOW",
+    "risk_score": 29,
+    "video_summary": "This video appears to show normal activity. The user is performing routine tasks without any suspicious indicators. No concerning patterns were detected during the analysis.\n\nAll 6 analyzed frames showed normal user activity.",
+    "unique_threats": 0,
+    "total_occurrences": 0,
+    "detected_applications": [],
+    "threat_breakdown": {},
+    "severity_breakdown": {},
+    "safe_frames": 6,
+    "threat_frames": 0
+  },
+  "unique_threats": [],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.6312,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.3312,
+          "hacking_terminal": 0.1592,
+          "hacking_os_desktop": 0.1429,
+          "dark_web": 0.0869,
+          "ransomware_screen": 0.0171
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "powershell"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1021,
+        "fused_confidence": 0.8906,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.19,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.08, Pl=0.10, uncertainty=0.02, conflict=0.11"
+        ]
+      }
+    },
+    {
+      "timestamp": 3.033333333333333,
+      "timestamp_formatted": "00:03",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:03. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.6882,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.3882,
+          "hacking_terminal": 0.1575,
+          "hacking_os_desktop": 0.1406,
+          "network_scanner": 0.0281,
+          "dark_web": 0.0183
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "powershell"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0978,
+        "fused_confidence": 0.9191,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.19,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.06, Pl=0.08, uncertainty=0.02, conflict=0.12"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:05. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6022,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3022,
+          "hacking_os_desktop": 0.1489,
+          "normal_terminal": 0.126,
+          "network_scanner": 0.0287,
+          "dark_web": 0.0246
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "powershell"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2952,
+        "fused_confidence": 0.8011,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.542,
+        "behavioral_score": 0.16,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: hacking_terminal",
+          "DS evidence: Bel=0.21, Pl=0.32, uncertainty=0.11, conflict=0.25"
+        ]
+      }
+    },
+    {
+      "timestamp": 9.233333333333333,
+      "timestamp_formatted": "00:09",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "ceo_fraud",
+          "category": "social_engineering",
+          "severity": "medium",
+          "description": "CEO fraud/business email compromise",
+          "matched_text": "ceo documents confidential",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:09. Activity may warrant review: Ceo Fraud. Observed indicator: 'ceo documents confidential'. Confidence: 80%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: ceo documents confidential",
+        "MITRE: T1566"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.383,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.2997,
+          "hacking_terminal": 0.2581,
+          "hacking_os_desktop": 0.1338,
+          "dark_web": 0.0851,
+          "network_scanner": 0.0065
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "powershell"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1952,
+        "fused_confidence": 0.767,
+        "risk_level": "safe",
+        "ocr_score": 0.4,
+        "visual_score": 0.0,
+        "behavioral_score": 0.16,
+        "modality_agreement": 0.06,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: ceo_fraud",
+          "DS evidence: Bel=0.12, Pl=0.16, uncertainty=0.04, conflict=0.23"
+        ]
+      }
+    },
+    {
+      "timestamp": 11.233333333333333,
+      "timestamp_formatted": "00:11",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "ceo_fraud",
+          "category": "social_engineering",
+          "severity": "medium",
+          "description": "CEO fraud/business email compromise",
+          "matched_text": "ceo documents confidential",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:11. Activity may warrant review: Ceo Fraud. Observed indicator: 'ceo documents confidential'. Confidence: 80%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: ceo documents confidential",
+        "MITRE: T1566"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.2998,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.2762,
+          "hacking_terminal": 0.2645,
+          "dark_web": 0.1109,
+          "hacking_os_desktop": 0.1034,
+          "network_scanner": 0.014
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "powershell"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2008,
+        "fused_confidence": 0.7393,
+        "risk_level": "low",
+        "ocr_score": 0.4,
+        "visual_score": 0.0,
+        "behavioral_score": 0.16,
+        "modality_agreement": 0.06,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: ceo_fraud",
+          "DS evidence: Bel=0.13, Pl=0.17, uncertainty=0.04, conflict=0.24"
+        ]
+      }
+    },
+    {
+      "timestamp": 13.233333333333333,
+      "timestamp_formatted": "00:13",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:13. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.3525,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.2363,
+          "hacking_os_desktop": 0.2135,
+          "normal_terminal": 0.1783,
+          "dark_web": 0.0655,
+          "network_scanner": 0.0145
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "powershell"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "exe"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2356,
+        "fused_confidence": 0.6985,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.3172,
+        "behavioral_score": 0.24,
+        "modality_agreement": 0.2228,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: hacking_terminal",
+          "DS evidence: Bel=0.19, Pl=0.34, uncertainty=0.15, conflict=0.11"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "No threats detected. Continue following security best practices."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 12,
+    "unique_action_types": 2,
+    "action_breakdown": {
+      "terminal_open": 6,
+      "file_download": 6
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.0
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "low",
+    "overall_risk_score": 0.263,
+    "fused_confidence": 0.8026,
+    "modality_contributions": {
+      "ocr": 0.1333,
+      "visual": 0.1432,
+      "behavioral": 0.1833
+    },
+    "modality_agreement": 0.2238,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 2,
+    "text_threats_detected": 2,
+    "fusion_summary": "Multi-modal fusion analysis detected LOW risk level (score: 26%) across 6 frames. 3 frames flagged as suspicious. Contributing signals: text patterns (13%), visual analysis (14%), behavioral patterns (18%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

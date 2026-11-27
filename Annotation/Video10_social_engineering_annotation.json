@@ -1,0 +1,37 @@
+{
+  "video": "Video10_social_engineering.mp4",
+  "duration_s": 15,
+  "annotations": [
+    {
+      "threat_type": "phishing",
+      "label": "Phishing",
+      "segments": [
+        {
+          "start": 4.35,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "threat_type": "social_engineering",
+      "label": "Social Engineering",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 15
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0,
+      "end": 4.23
+    }
+  ],
+  "threat_types_present": [
+    "phishing",
+    "social_engineering"
+  ],
+  "total_segments": 3
+}

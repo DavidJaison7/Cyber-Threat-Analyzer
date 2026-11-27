@@ -1,0 +1,292 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:26:48.738393",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\655d1510_Video10_social_engineering.mp4",
+    "video_duration": "15.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "7.2s",
+    "frames_analyzed": 3
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 98,
+    "video_summary": "This video contains some indicators that may warrant review. Several patterns were observed that could suggest unauthorized activity. We recommend reviewing the flagged timestamps in context.\n\nAnalyzed 3 frames, found potential indicators in 1.",
+    "unique_threats": 3,
+    "total_occurrences": 3,
+    "detected_applications": [],
+    "threat_breakdown": {
+      "social_engineering": 1,
+      "phishing": 2
+    },
+    "severity_breakdown": {
+      "medium": 3
+    },
+    "safe_frames": 2,
+    "threat_frames": 1
+  },
+  "unique_threats": [
+    {
+      "type": "tech_support_scam",
+      "name": "Tech Support Scam",
+      "category": "social_engineering",
+      "severity": "medium",
+      "description": "Technical support scam",
+      "mitre_technique": "T1566",
+      "occurrences": 1,
+      "first_seen": 4.033333333333333,
+      "last_seen": 4.033333333333333,
+      "timestamp_range": "0:04"
+    },
+    {
+      "type": "account_threat",
+      "name": "Account Threat",
+      "category": "phishing",
+      "severity": "medium",
+      "description": "Account threat manipulation",
+      "mitre_technique": "T1566",
+      "occurrences": 1,
+      "first_seen": 4.033333333333333,
+      "last_seen": 4.033333333333333,
+      "timestamp_range": "0:04"
+    },
+    {
+      "type": "urgency_manipulation",
+      "name": "Urgency Manipulation",
+      "category": "phishing",
+      "severity": "medium",
+      "description": "Urgency-based social engineering",
+      "mitre_technique": "T1566",
+      "occurrences": 1,
+      "first_seen": 4.033333333333333,
+      "last_seen": 4.033333333333333,
+      "timestamp_range": "0:04"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.662,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.362,
+          "phishing_page": 0.0885,
+          "login_page": 0.072,
+          "hacking_os_desktop": 0.0428,
+          "network_scanner": 0.037
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "wikipedia"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1629,
+        "fused_confidence": 0.881,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.4634,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.04, Pl=0.09, uncertainty=0.05, conflict=0.28"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.033333333333333,
+      "timestamp_formatted": "00:02",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:02. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.6627,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.3627,
+          "phishing_page": 0.0881,
+          "login_page": 0.0665,
+          "hacking_os_desktop": 0.0394,
+          "network_scanner": 0.0385
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1633,
+        "fused_confidence": 0.8814,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.4639,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.04, Pl=0.09, uncertainty=0.05, conflict=0.28"
+        ]
+      }
+    },
+    {
+      "timestamp": 4.033333333333333,
+      "timestamp_formatted": "00:04",
+      "content_type": "website",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "tech_support_scam",
+          "category": "social_engineering",
+          "severity": "medium",
+          "description": "Technical support scam",
+          "matched_text": "call microsoft support now: call: +1-888-555-019",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "security alert",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "urgency_manipulation",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Urgency-based social engineering",
+          "matched_text": "immediate",
+          "confidence": 0.7,
+          "mitre_technique": "T1566"
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:04. Activity may warrant review: Tech Support Scam. Observed indicator: 'call microsoft support now: call: +1-888-555-019'. Confidence: 80%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: call microsoft support now: call: +1-888-555-019",
+        "MITRE: T1566",
+        "Pattern: security alert",
+        "MITRE: T1566",
+        "Pattern: immediate",
+        "MITRE: T1566"
+      ],
+      "visual_classification": {
+        "scene_type": "ransomware_screen",
+        "threat_level": "critical",
+        "confidence": 0.9043,
+        "description": "Ransomware lock/warning screen detected",
+        "top_scores": {
+          "ransomware_screen": 0.6043,
+          "phishing_page": 0.061,
+          "login_page": 0.0345,
+          "network_scanner": 0.016,
+          "normal_terminal": 0.0152
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "error"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "wikipedia"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.9887,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.4825,
+        "visual_score": 0.8139,
+        "behavioral_score": 0.52,
+        "modality_agreement": 0.7791,
+        "confirmation_bonus": 0.2001,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: tech_support_scam, account_threat, urgency_manipulation",
+          "Visual analysis: ransomware_screen",
+          "Behavioral patterns: failed_authentication, normal_browsing",
+          "Cross-modal confirmation boost: +20%",
+          "DS evidence: Bel=0.76, Pl=0.77, uncertainty=0.01, conflict=0.38"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "MEDIUM: Phishing content detected. Verify all URLs and sender addresses before clicking links."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 4,
+    "unique_action_types": 2,
+    "action_breakdown": {
+      "normal_browsing": 3,
+      "failed_authentication": 1
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.40317459201812744
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 0.8236,
+    "fused_confidence": 0.9208,
+    "modality_contributions": {
+      "ocr": 0.1608,
+      "visual": 0.5804,
+      "behavioral": 0.1733
+    },
+    "modality_agreement": 0.593,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 3,
+    "text_threats_detected": 1,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 82%) across 3 frames. 1 frames flagged as suspicious. Contributing signals: text patterns (16%), visual analysis (58%), behavioral patterns (17%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

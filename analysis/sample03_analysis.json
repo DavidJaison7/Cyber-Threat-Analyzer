@@ -1,0 +1,298 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:45:05.188563",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\7d852606_sample03.mp4",
+    "video_duration": "8.9s",
+    "video_resolution": "1914x1080",
+    "processing_time": "25.1s",
+    "frames_analyzed": 5
+  },
+  "summary": {
+    "overall_risk_level": "SAFE",
+    "risk_score": 0,
+    "video_summary": "This video appears to show normal activity. The user is performing routine tasks without any suspicious indicators. No concerning patterns were detected during the analysis.\n\nAll 5 analyzed frames showed normal user activity.",
+    "unique_threats": 0,
+    "total_occurrences": 0,
+    "detected_applications": [],
+    "threat_breakdown": {},
+    "severity_breakdown": {},
+    "safe_frames": 5,
+    "threat_frames": 0
+  },
+  "unique_threats": [],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.4071,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.2364,
+          "hacking_os_desktop": 0.151,
+          "normal_application": 0.1047,
+          "browser": 0.0741,
+          "hacking_terminal": 0.0192
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_desktop"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.4785,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.33, uncertainty=0.33, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.033333333333333,
+      "timestamp_formatted": "00:02",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:02. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.7404,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.4404,
+          "browser": 0.1649,
+          "hacking_os_desktop": 0.0774,
+          "normal_application": 0.0258,
+          "hacking_terminal": 0.009
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_desktop"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.6452,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.14, uncertainty=0.14, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 4.3,
+      "timestamp_formatted": "00:04",
+      "content_type": "file_manager",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:04. User is viewing file_manager content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.7333,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.4333,
+          "hacking_os_desktop": 0.0923,
+          "normal_application": 0.083,
+          "ransomware_screen": 0.0689,
+          "network_scanner": 0.0191
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "hack"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_desktop"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1752,
+        "fused_confidence": 0.7917,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.39,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Behavioral patterns: tool_loaded, normal_browsing",
+          "DS evidence: Bel=0.08, Pl=0.20, uncertainty=0.11, conflict=0.19"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.3,
+      "timestamp_formatted": "00:06",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:06. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.7266,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.4266,
+          "normal_application": 0.1236,
+          "hacking_os_desktop": 0.0801,
+          "browser": 0.056,
+          "hacking_terminal": 0.0096
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_desktop"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.6383,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.15, uncertainty=0.15, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 8.3,
+      "timestamp_formatted": "00:08",
+      "content_type": "file_manager",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:08. User is viewing file_manager content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.6524,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.3524,
+          "hacking_os_desktop": 0.1673,
+          "ransomware_screen": 0.0377,
+          "normal_application": 0.0374,
+          "browser": 0.0369
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_desktop"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.6012,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.19, uncertainty=0.19, conflict=0.00"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "No threats detected. Continue following security best practices."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 6,
+    "unique_action_types": 2,
+    "action_breakdown": {
+      "normal_browsing": 5,
+      "tool_loaded": 1
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.2950694630146027
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "safe",
+    "overall_risk_score": 0.1332,
+    "fused_confidence": 0.631,
+    "modality_contributions": {
+      "ocr": 0.0,
+      "visual": 0.0,
+      "behavioral": 0.078
+    },
+    "modality_agreement": 0.5,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 0,
+    "text_threats_detected": 0,
+    "fusion_summary": "Multi-modal analysis of 5 frames found no significant threats. All analysis channels (text, visual, behavioral) indicate normal activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

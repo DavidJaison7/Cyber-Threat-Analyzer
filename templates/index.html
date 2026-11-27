@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Threat Analyzer V4</title>
+    <meta name="description" content="AI-powered multi-modal cyber threat detection from screen recordings">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- Subtle grid background -->
+    <div class="bg-grid"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+            </div>
+            <div>
+                <h1>Cyber Threat Analyzer</h1>
+                <span class="version">V4</span>
+            </div>
+        </div>
+        <nav>
+            <a href="#" class="nav-link active">Analyze</a>
+            <a href="#results-section" class="nav-link">Results</a>
+            <a href="#about-section" class="nav-link">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Upload Section -->
+        <section class="upload-section" id="upload-section">
+            <div class="section-label">UPLOAD</div>
+            <h2>Analyze a Screen Recording</h2>
+            <p class="subtitle">Drop a video file to detect cyber threats using multi-modal AI analysis</p>
+
+            <div class="upload-zone" id="upload-zone">
+                <div class="upload-content" id="upload-content">
+                    <div class="upload-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="17 8 12 3 7 8" />
+                            <line x1="12" y1="3" x2="12" y2="15" />
+                        </svg>
+                    </div>
+                    <p class="upload-text">Drag & drop your video here</p>
+                    <p class="upload-hint">or click to browse</p>
+                    <p class="upload-formats">MP4, AVI, MOV, MKV — Max 500MB</p>
+                </div>
+                <div class="file-selected" id="file-selected" style="display:none;">
+                    <div class="file-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <polygon points="23 7 16 12 23 17 23 7" />
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                        </svg>
+                    </div>
+                    <div class="file-info">
+                        <p class="file-name" id="file-name">video.mp4</p>
+                        <p class="file-size" id="file-size">12.4 MB</p>
+                    </div>
+                    <button class="file-remove" id="file-remove" title="Remove">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18" />
+                            <line x1="6" y1="6" x2="18" y2="18" />
+                        </svg>
+                    </button>
+                </div>
+                <input type="file" id="file-input" accept="video/*" hidden>
+            </div>
+
+            <button class="btn-analyze" id="btn-analyze" disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                Analyze Video
+            </button>
+        </section>
+
+        <!-- Progress Section -->
+        <section class="progress-section" id="progress-section" style="display:none;">
+            <div class="section-label">PROCESSING</div>
+            <h2>Analyzing Video</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <span class="progress-percent" id="progress-percent">0%</span>
+            </div>
+
+            <div class="step-list" id="step-list">
+                <!-- Steps injected by JS -->
+            </div>
+
+            <div class="processing-stats" id="processing-stats">
+                <div class="stat">
+                    <span class="stat-label">Frames</span>
+                    <span class="stat-value" id="stat-frames">--</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Time</span>
+                    <span class="stat-value" id="stat-time">--</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Threats</span>
+                    <span class="stat-value" id="stat-threats">--</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="results-section" style="display:none;">
+            <div class="section-label">RESULTS</div>
+            <h2>Analysis Complete</h2>
+
+            <!-- Verdict Card -->
+            <div class="verdict-card" id="verdict-card">
+                <div class="verdict-icon" id="verdict-icon"></div>
+                <div class="verdict-text">
+                    <h3 id="verdict-title">--</h3>
+                    <p id="verdict-subtitle">--</p>
+                </div>
+                <div class="verdict-score" id="verdict-score">--</div>
+            </div>
+
+            <!-- Analysis Summary -->
+            <div class="summary-section" id="summary-section" style="display:none;">
+                <h3>Analysis Summary</h3>
+                <p class="summary-text" id="summary-text"></p>
+                <div class="summary-apps" id="summary-apps" style="display:none;">
+                    <span class="apps-label">Applications Detected:</span>
+                    <div class="apps-tags" id="apps-tags"></div>
+                </div>
+                <div class="summary-fusion" id="summary-fusion" style="display:none;">
+                    <span class="fusion-label">Fusion Engine:</span>
+                    <span class="fusion-text" id="fusion-text"></span>
+                </div>
+            </div>
+
+            <!-- Metrics Grid -->
+            <div class="metrics-grid" id="metrics-grid">
+                <!-- Injected by JS -->
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline-section">
+                <h3>Threat Timeline</h3>
+                <div class="timeline" id="timeline">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+
+            <!-- Detected Threats -->
+            <div class="threats-list" id="threats-list">
+                <h3>Detected Threats</h3>
+                <!-- Injected by JS -->
+            </div>
+
+            <!-- Frame-by-Frame Captions -->
+            <div class="captions-section" id="captions-section" style="display:none;">
+                <h3>Frame-by-Frame Analysis</h3>
+                <div class="captions-list" id="captions-list">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="result-actions">
+                <a class="btn-secondary" id="btn-download-json" href="#" download>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    Download JSON
+                </a>
+                <a class="btn-secondary" id="btn-download-report" href="#" download>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                        <polyline points="14 2 14 8 20 8" />
+                    </svg>
+                    Download Report
+                </a>
+                <button class="btn-analyze" id="btn-new" onclick="resetUI()">
+                    New Analysis
+                </button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about-section">
+            <div class="section-label">ABOUT</div>
+            <h2>How It Works</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-num">01</div>
+                    <h4>Frame Extraction</h4>
+                    <p>Adaptive sampling extracts key frames from the video, avoiding redundant analysis</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-num">02</div>
+                    <h4>OCR Text Analysis</h4>
+                    <p>Extracts all on-screen text — URLs, commands, filenames — using EasyOCR</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-num">03</div>
+                    <h4>CLIP Visual AI</h4>
+                    <p>Zero-shot scene classification identifies threat types visually</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-num">04</div>
+                    <h4>Pattern Matching</h4>
+                    <p>Detects malicious commands, phishing URLs, and attack signatures in text</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-num">05</div>
+                    <h4>Behavioral Analysis</h4>
+                    <p>Tracks multi-step attack sequences over time across frames</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-num">06</div>
+                    <h4>Threat Fusion</h4>
+                    <p>Combines all signals with weighted fusion for final threat verdict</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Cyber Threat Analyzer V4 — Multi-Modal AI Forensic Analysis</p>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

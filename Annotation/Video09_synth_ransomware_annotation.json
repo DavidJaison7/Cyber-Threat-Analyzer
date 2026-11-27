@@ -1,0 +1,30 @@
+{
+  "video": "Video09_synth_ransomware.mp4",
+  "duration_s": 15,
+  "annotations": [
+    {
+      "threat_type": "malware",
+      "label": "Malware",
+      "segments": [
+        {
+          "start": 7.45,
+          "end": 8.22
+        },
+        {
+          "start": 8.25,
+          "end": 15
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0.02,
+      "end": 7.27
+    }
+  ],
+  "threat_types_present": [
+    "malware"
+  ],
+  "total_segments": 3
+}

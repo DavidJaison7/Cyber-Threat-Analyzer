@@ -1,0 +1,952 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T15:11:57.677396",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\a71462ce_Video01_BruteForce.mp4",
+    "video_duration": "18.6s",
+    "video_resolution": "720x1280",
+    "processing_time": "7.2s",
+    "frames_analyzed": 7
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 100,
+    "video_summary": "This video contains critical security indicators. The observed activity is strongly consistent with attack patterns. Immediate investigation and response is recommended.\n\nAnalyzed 7 frames, found potential indicators in 5.",
+    "unique_threats": 4,
+    "total_occurrences": 17,
+    "detected_applications": [],
+    "threat_breakdown": {
+      "network_attack": 4
+    },
+    "severity_breakdown": {
+      "critical": 4
+    },
+    "safe_frames": 2,
+    "threat_frames": 5
+  },
+  "unique_threats": [
+    {
+      "type": "brute_force_tool",
+      "name": "Brute Force Tool",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Brute force attack tool detected",
+      "mitre_technique": "T1110",
+      "occurrences": 3,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 12.033333333333333,
+      "timestamp_range": "0:00-0:12"
+    },
+    {
+      "type": "instagram_hacking_tool",
+      "name": "Instagram Hacking Tool",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Instagram-specific attack tool",
+      "mitre_technique": "T1110",
+      "occurrences": 3,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 12.033333333333333,
+      "timestamp_range": "0:00-0:12"
+    },
+    {
+      "type": "facebook_hacking_tool",
+      "name": "Facebook Hacking Tool",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Facebook-specific attack tool",
+      "mitre_technique": "T1110",
+      "occurrences": 2,
+      "first_seen": 4.033333333333333,
+      "last_seen": 6.033333333333333,
+      "timestamp_range": "0:04-0:06"
+    },
+    {
+      "type": "password_wordlist",
+      "name": "Password Wordlist",
+      "category": "network_attack",
+      "severity": "critical",
+      "description": "Password wordlist for brute force",
+      "mitre_technique": "T1110",
+      "occurrences": 2,
+      "first_seen": 6.033333333333333,
+      "last_seen": 12.033333333333333,
+      "timestamp_range": "0:06-0:12"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "application",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "brute_force_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Brute force attack tool detected",
+          "matched_text": "brute force",
+          "confidence": 0.9,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "instagram_hacking_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Instagram-specific attack tool",
+          "matched_text": "instagram hack",
+          "confidence": 0.9,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "instagram",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:00. Activity strongly suggests brute force tool behavior. Observed pattern: 'brute force'. MITRE reference: T1110. Confidence: 90%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: brute force",
+        "MITRE: T1110",
+        "Pattern: instagram hack",
+        "MITRE: T1110",
+        "Pattern: instagram"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6818,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3818,
+          "dark_web": 0.1929,
+          "social_media": 0.0709,
+          "network_scanner": 0.0213,
+          "phishing_page": 0.0144
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "brute force"
+        },
+        {
+          "action_type": "attack_running",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "e"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "rce"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "instagram"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.9859,
+        "visual_score": 0.6136,
+        "behavioral_score": 0.72,
+        "modality_agreement": 0.7518,
+        "confirmation_bonus": 0.1971,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: brute_force_tool, instagram_hacking_tool, social_media_accessed",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, attack_running",
+          "Cross-modal confirmation boost: +20%",
+          "DS evidence: Bel=0.97, Pl=0.97, uncertainty=0.00, conflict=0.29"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.033333333333333,
+      "timestamp_formatted": "00:02",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:02. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.2496,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.1893,
+          "hacking_terminal": 0.1591,
+          "dark_web": 0.1026,
+          "network_scanner": 0.0573,
+          "ransomware_screen": 0.057
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.097,
+        "fused_confidence": 0.6248,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.16,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.10, Pl=0.25, uncertainty=0.16, conflict=0.03"
+        ]
+      }
+    },
+    {
+      "timestamp": 4.033333333333333,
+      "timestamp_formatted": "00:04",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "facebook_hacking_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Facebook-specific attack tool",
+          "matched_text": "facebook-brut insta-brute-twitter-brute-facebook-brut.zip real world' desktop ini info.json info txt ip.txt kinematics shortcut ink location. json location.txt maxphisher.py setup.py smh.py stripe_php_payment_gateway.zip idownloads $ cd insta-brute-twitter-brute-facebook-brut/ idownloads/ insta-brute-twitter-brute",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "twitter",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "facebook",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:04. Activity strongly suggests facebook hacking tool behavior. Observed pattern: 'facebook-brut insta-brute-twitter-brute-facebook-b'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: facebook-brut insta-brute-twitter-brute-facebook-b",
+        "MITRE: T1110",
+        "Pattern: twitter",
+        "Pattern: facebook"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.736,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.436,
+          "network_scanner": 0.1649,
+          "normal_terminal": 0.0533,
+          "hacking_os_desktop": 0.0214,
+          "dark_web": 0.0211
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "insta-brute"
+        },
+        {
+          "action_type": "phishing_setup",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "phish"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "py"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "twitter"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.9104,
+        "visual_score": 0.6624,
+        "behavioral_score": 0.64,
+        "modality_agreement": 0.8198,
+        "confirmation_bonus": 0.2047,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: facebook_hacking_tool, social_media_accessed, social_media_accessed",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, phishing_setup",
+          "Cross-modal confirmation boost: +20%",
+          "DS evidence: Bel=0.95, Pl=0.95, uncertainty=0.00, conflict=0.37"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.033333333333333,
+      "timestamp_formatted": "00:06",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "facebook_hacking_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Facebook-specific attack tool",
+          "matched_text": "facebook-brut insta brute-twitter-brute-facebook-brut.zip real world' desktop ini info.json info txt ip.txt kinematics shortcut ink location. json location.txt maxphisher.py setup.py smh. py stripe_php_payment_gateway.zip downloads $ cd insta-brute-twitter-brute-facebook-brut/ downloads insta-brute-twitter-brute-facebook-brut $ 1s readme . md cupp 05 rockyou.txt src adarshi.txt images random smh. py idownloads insta-brute-twitter-brute",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "password_wordlist",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Password wordlist for brute force",
+          "matched_text": "rockyou",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "twitter",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "facebook",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:06. Activity strongly suggests facebook hacking tool behavior. Observed pattern: 'facebook-brut insta brute-twitter-brute-facebook-b'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: facebook-brut insta brute-twitter-brute-facebook-b",
+        "MITRE: T1110",
+        "Pattern: rockyou",
+        "MITRE: T1110",
+        "Pattern: twitter",
+        "Pattern: facebook"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.6411,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.3411,
+          "network_scanner": 0.122,
+          "normal_terminal": 0.0512,
+          "hacking_os_desktop": 0.0336,
+          "dark_web": 0.0083
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "insta-brute"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "rockyou"
+        },
+        {
+          "action_type": "phishing_setup",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "phish"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "py"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "twitter"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.577,
+        "behavioral_score": 0.64,
+        "modality_agreement": 0.718,
+        "confirmation_bonus": 0.1933,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: facebook_hacking_tool, password_wordlist, social_media_accessed",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, wordlist_loaded",
+          "Cross-modal confirmation boost: +19%",
+          "DS evidence: Bel=0.98, Pl=0.98, uncertainty=0.00, conflict=0.36"
+        ]
+      }
+    },
+    {
+      "timestamp": 8.033333333333333,
+      "timestamp_formatted": "00:08",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:08. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.1643,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.1343,
+          "normal_terminal": 0.1192,
+          "ransomware_screen": 0.0947,
+          "normal_desktop": 0.091,
+          "dark_web": 0.0751
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1109,
+        "fused_confidence": 0.5059,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.1479,
+        "behavioral_score": 0.135,
+        "modality_agreement": 0.9871,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.07, Pl=0.53, uncertainty=0.47, conflict=0.02",
+          "\u26a0\ufe0f Conflicting Signals \u2014 Human Review Recommended"
+        ]
+      }
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "timestamp_formatted": "00:10",
+      "content_type": "application",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "instagram_hacking_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Instagram-specific attack tool",
+          "matched_text": "instagram/attackrbrute",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "brute_force_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Brute force attack tool detected",
+          "matched_text": "bruteforce",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "instagram",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:10. Activity strongly suggests instagram hacking tool behavior. Observed pattern: 'instagram/attackrbrute'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: instagram/attackrbrute",
+        "MITRE: T1110",
+        "Pattern: bruteforce",
+        "MITRE: T1110",
+        "Pattern: instagram"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.2484,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.2194,
+          "hacking_terminal": 0.2049,
+          "network_scanner": 0.0524,
+          "hacking_os_desktop": 0.043,
+          "dark_web": 0.036
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr",
+          "details": "attack"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.75,
+          "source": "ocr",
+          "details": "username"
+        },
+        {
+          "action_type": "attack_running",
+          "confidence": 0.75,
+          "source": "ocr",
+          "details": "e"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "rce"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "instagram"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 0.8503,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.675,
+        "modality_agreement": 0.675,
+        "confirmation_bonus": 0.1256,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: instagram_hacking_tool, brute_force_tool, social_media_accessed",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +13%",
+          "DS evidence: Bel=0.96, Pl=0.97, uncertainty=0.01, conflict=0.27"
+        ]
+      }
+    },
+    {
+      "timestamp": 12.033333333333333,
+      "timestamp_formatted": "00:12",
+      "content_type": "application",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "instagram_hacking_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Instagram-specific attack tool",
+          "matched_text": "instagram/attack/brute",
+          "confidence": 0.95,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "brute_force_tool",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Brute force attack tool detected",
+          "matched_text": "bruteforce",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "password_wordlist",
+          "category": "network_attack",
+          "severity": "critical",
+          "description": "Password wordlist for brute force",
+          "matched_text": "wordlist",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "instagram",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:12. Activity strongly suggests instagram hacking tool behavior. Observed pattern: 'instagram/attack/brute'. MITRE reference: T1110. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: instagram/attack/brute",
+        "MITRE: T1110",
+        "Pattern: bruteforce",
+        "MITRE: T1110",
+        "Pattern: wordlist",
+        "MITRE: T1110",
+        "Pattern: instagram"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.3702,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.2739,
+          "normal_terminal": 0.2258,
+          "network_scanner": 0.0637,
+          "normal_desktop": 0.0327,
+          "hacking_os_desktop": 0.0275
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "attack"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "victim?"
+        },
+        {
+          "action_type": "wordlist_loaded",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "wordlist"
+        },
+        {
+          "action_type": "attack_running",
+          "confidence": 0.9,
+          "source": "ocr+clip",
+          "details": "e"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "rce"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "instagram"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 0.9789,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.3332,
+        "behavioral_score": 0.81,
+        "modality_agreement": 0.5555,
+        "confirmation_bonus": 0.175,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: instagram_hacking_tool, brute_force_tool, password_wordlist",
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +17%",
+          "DS evidence: Bel=0.99, Pl=0.99, uncertainty=0.00, conflict=0.23"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [
+    {
+      "timestamp": 0.03333333333333333,
+      "threat": "Brute Force Tool",
+      "severity": "critical",
+      "indicator": "brute force",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 0.03333333333333333,
+      "threat": "Instagram Hacking Tool",
+      "severity": "critical",
+      "indicator": "instagram hack",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 4.033333333333333,
+      "threat": "Facebook Hacking Tool",
+      "severity": "critical",
+      "indicator": "facebook-brut insta-brute-twitter-brute-facebook-brut.zip real world' desktop ini info.json info txt",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 6.033333333333333,
+      "threat": "Facebook Hacking Tool",
+      "severity": "critical",
+      "indicator": "facebook-brut insta brute-twitter-brute-facebook-brut.zip real world' desktop ini info.json info txt",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 6.033333333333333,
+      "threat": "Password Wordlist",
+      "severity": "critical",
+      "indicator": "rockyou",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "threat": "Instagram Hacking Tool",
+      "severity": "critical",
+      "indicator": "instagram/attackrbrute",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "threat": "Brute Force Tool",
+      "severity": "critical",
+      "indicator": "bruteforce",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 12.033333333333333,
+      "threat": "Instagram Hacking Tool",
+      "severity": "critical",
+      "indicator": "instagram/attack/brute",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 12.033333333333333,
+      "threat": "Brute Force Tool",
+      "severity": "critical",
+      "indicator": "bruteforce",
+      "mitre": "T1110"
+    },
+    {
+      "timestamp": 12.033333333333333,
+      "threat": "Password Wordlist",
+      "severity": "critical",
+      "indicator": "wordlist",
+      "mitre": "T1110"
+    }
+  ],
+  "recommendations": [
+    "HIGH: Network-based attack detected. Review firewall logs and check for unauthorized connections."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 36,
+    "unique_action_types": 9,
+    "action_breakdown": {
+      "terminal_open": 7,
+      "tool_loaded": 5,
+      "attack_running": 3,
+      "exploit_launched": 3,
+      "file_download": 7,
+      "social_media_access": 5,
+      "phishing_setup": 2,
+      "wordlist_loaded": 2,
+      "target_entered": 2
+    },
+    "sequences_detected": 5,
+    "sequences": [
+      {
+        "name": "Brute Force Attack Sequence",
+        "severity": "critical",
+        "confidence": 1.0,
+        "time_span": "12.0s",
+        "steps_matched": 5,
+        "mitre": [
+          "T1110",
+          "T1110.001",
+          "T1110.003"
+        ]
+      },
+      {
+        "name": "Social Media Account Takeover",
+        "severity": "critical",
+        "confidence": 0.8767,
+        "time_span": "12.0s",
+        "steps_matched": 4,
+        "mitre": [
+          "T1110",
+          "T1078"
+        ]
+      },
+      {
+        "name": "Privilege Escalation Sequence",
+        "severity": "critical",
+        "confidence": 0.6967,
+        "time_span": "6.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1068",
+          "T1548"
+        ]
+      },
+      {
+        "name": "Malware Deployment Sequence",
+        "severity": "high",
+        "confidence": 0.7992,
+        "time_span": "8.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1204",
+          "T1059"
+        ]
+      },
+      {
+        "name": "Network Reconnaissance Sequence",
+        "severity": "high",
+        "confidence": 0.6967,
+        "time_span": "6.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1046",
+          "T1595",
+          "T1190"
+        ]
+      }
+    ],
+    "behavioral_threat_score": 0.6664207994937896
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 1.0,
+    "fused_confidence": 0.8514,
+    "modality_contributions": {
+      "ocr": 0.6995,
+      "visual": 0.3334,
+      "behavioral": 0.54
+    },
+    "modality_agreement": 0.7153,
+    "attack_sequences_detected": 5,
+    "visual_threats_detected": 4,
+    "text_threats_detected": 5,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 100%) across 7 frames. 5 frames flagged as suspicious. Contributing signals: text patterns (70%), visual analysis (33%), behavioral patterns (54%). Temporal analysis detected 5 attack sequence(s), indicating coordinated malicious activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.3,
+      "novelty_features": true
+    }
+  }
+}

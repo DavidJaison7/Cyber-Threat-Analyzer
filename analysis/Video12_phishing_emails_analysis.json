@@ -1,0 +1,273 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:29:23.311023",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\0eca857c_Video12_phishing_emails.mp4",
+    "video_duration": "20.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "7.5s",
+    "frames_analyzed": 4
+  },
+  "summary": {
+    "overall_risk_level": "SAFE",
+    "risk_score": 0,
+    "video_summary": "This video appears to show normal activity. The user is performing routine tasks without any suspicious indicators. No concerning patterns were detected during the analysis.\n\nAll 4 analyzed frames showed normal user activity.",
+    "unique_threats": 0,
+    "total_occurrences": 0,
+    "detected_applications": [],
+    "threat_breakdown": {},
+    "severity_breakdown": {},
+    "safe_frames": 4,
+    "threat_frames": 0
+  },
+  "unique_threats": [],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:00. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.3973,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.1856,
+          "login_page": 0.0805,
+          "browser": 0.0797,
+          "phishing_page": 0.0682,
+          "normal_terminal": 0.0443
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0967,
+        "fused_confidence": 0.7243,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.2781,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.7569,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.06, Pl=0.25, uncertainty=0.20, conflict=0.08"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.233333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:05. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.381,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.1848,
+          "browser": 0.0902,
+          "phishing_page": 0.0868,
+          "ransomware_screen": 0.0701,
+          "dark_web": 0.0639
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0407,
+        "fused_confidence": 0.7364,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0762,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.9588,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.03, Pl=0.22, uncertainty=0.19, conflict=0.03"
+        ]
+      }
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "timestamp_formatted": "00:10",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:10. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.2327,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.1638,
+          "dark_web": 0.1293,
+          "phishing_page": 0.0951,
+          "browser": 0.0822,
+          "ransomware_screen": 0.0359
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0327,
+        "fused_confidence": 0.6652,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0465,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.9885,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.02, Pl=0.26, uncertainty=0.23, conflict=0.01"
+        ]
+      }
+    },
+    {
+      "timestamp": 15.066666666666666,
+      "timestamp_formatted": "00:15",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:15. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.2595,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.1693,
+          "phishing_page": 0.1242,
+          "dark_web": 0.1027,
+          "login_page": 0.0424,
+          "normal_terminal": 0.0394
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0126,
+        "fused_confidence": 0.5698,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.01, Pl=0.13, uncertainty=0.12, conflict=0.01"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "No threats detected. Continue following security best practices."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 1,
+    "unique_action_types": 1,
+    "action_breakdown": {
+      "normal_browsing": 1
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.0
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "safe",
+    "overall_risk_score": 0.0814,
+    "fused_confidence": 0.6739,
+    "modality_contributions": {
+      "ocr": 0.035,
+      "visual": 0.1002,
+      "behavioral": 0.0
+    },
+    "modality_agreement": 0.8011,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 0,
+    "text_threats_detected": 0,
+    "fusion_summary": "Multi-modal analysis of 4 frames found no significant threats. All analysis channels (text, visual, behavioral) indicate normal activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

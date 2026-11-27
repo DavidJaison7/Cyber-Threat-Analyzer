@@ -1,0 +1,46 @@
+{
+  "video": "Video04_BruteForce.mp4",
+  "duration_s": 20.00,
+  "annotations": [
+    {
+      "threat_type": "network_attack",
+      "label": "Network Attack",
+      "segments": [
+        {
+          "start": 0,
+          "end": 0.19
+        }
+      ]
+    },
+    {
+      "threat_type": "network_attack",
+      "label": "Network Attack",
+      "segments": [
+        {
+          "start": 0.05,
+          "end": 0.19
+        }
+      ]
+    },
+    {
+      "threat_type": "network_attack",
+      "label": "Network Attack",
+      "segments": [
+        {
+          "start": 0,
+          "end": 0.0333333333333333
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0,
+      "end": 0
+    }
+  ],
+  "threat_types_present": [
+    "network_attack"
+  ],
+  "total_segments": 3
+}

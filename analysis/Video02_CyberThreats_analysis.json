@@ -1,0 +1,1034 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T15:43:55.407949",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\49d08f63_Video02_CyberThreats.mp4",
+    "video_duration": "35.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "9.3s",
+    "frames_analyzed": 9
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 100,
+    "video_summary": "This video contains multiple concerning indicators. The observed patterns suggest possible malicious or unauthorized activity. A thorough review by security personnel is recommended.\n\nAnalyzed 9 frames, found potential indicators in 6.",
+    "unique_threats": 7,
+    "total_occurrences": 19,
+    "detected_applications": [
+      "PayPal",
+      "Reddit"
+    ],
+    "threat_breakdown": {
+      "phishing": 4,
+      "data_theft": 1,
+      "malware": 2
+    },
+    "severity_breakdown": {
+      "high": 3,
+      "medium": 4
+    },
+    "safe_frames": 3,
+    "threat_frames": 6
+  },
+  "unique_threats": [
+    {
+      "type": "account_threat",
+      "name": "Account Threat",
+      "category": "phishing",
+      "severity": "medium",
+      "description": "Account threat manipulation",
+      "mitre_technique": "T1566",
+      "occurrences": 4,
+      "first_seen": 11.0,
+      "last_seen": 13.0,
+      "timestamp_range": "0:11-0:13"
+    },
+    {
+      "type": "urgency_manipulation",
+      "name": "Urgency Manipulation",
+      "category": "phishing",
+      "severity": "medium",
+      "description": "Urgency-based social engineering",
+      "mitre_technique": "T1566",
+      "occurrences": 4,
+      "first_seen": 11.0,
+      "last_seen": 13.0,
+      "timestamp_range": "0:11-0:13"
+    },
+    {
+      "type": "typosquatting_domain",
+      "name": "Typosquatting Domain",
+      "category": "phishing",
+      "severity": "high",
+      "description": "Typosquatting domain detected",
+      "mitre_technique": "T1566",
+      "occurrences": 2,
+      "first_seen": 11.0,
+      "last_seen": 13.0,
+      "timestamp_range": "0:11-0:13"
+    },
+    {
+      "type": "keylogger_import",
+      "name": "Keylogger Import",
+      "category": "malware",
+      "severity": "high",
+      "description": "Python keylogger library import",
+      "mitre_technique": "T1056",
+      "occurrences": 2,
+      "first_seen": 21.0,
+      "last_seen": 21.0,
+      "timestamp_range": "0:21"
+    },
+    {
+      "type": "credential_request",
+      "name": "Credential Request",
+      "category": "phishing",
+      "severity": "medium",
+      "description": "Direct credential request",
+      "mitre_technique": "T1566",
+      "occurrences": 2,
+      "first_seen": 11.0,
+      "last_seen": 13.0,
+      "timestamp_range": "0:11-0:13"
+    },
+    {
+      "type": "unusual_sign-in_alert",
+      "name": "Unusual Sign-in Alert",
+      "category": "data_theft",
+      "severity": "medium",
+      "description": "Unusual sign-in activity detected",
+      "mitre_technique": "T1078",
+      "occurrences": 2,
+      "first_seen": 11.0,
+      "last_seen": 13.0,
+      "timestamp_range": "0:11-0:13"
+    },
+    {
+      "type": "keyboard_hook",
+      "name": "Keyboard Hook",
+      "category": "malware",
+      "severity": "high",
+      "description": "Keyboard event hooking code",
+      "mitre_technique": "T1056",
+      "occurrences": 1,
+      "first_seen": 21.0,
+      "last_seen": 21.0,
+      "timestamp_range": "0:21"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 1.0,
+      "timestamp_formatted": "00:01",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:01. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.6849,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.3849,
+          "hacking_terminal": 0.1307,
+          "network_scanner": 0.1153,
+          "dark_web": 0.0762,
+          "hacking_os_desktop": 0.0299
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "terminal"
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "payload"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "payload"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.5575,
+        "fused_confidence": 0.9175,
+        "risk_level": "medium",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.72,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Behavioral patterns: terminal_open, tool_loaded, exploit_launched",
+          "DS evidence: Bel=0.41, Pl=0.44, uncertainty=0.03, conflict=0.47"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.0,
+      "timestamp_formatted": "00:06",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:06. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "code_editor",
+        "threat_level": "safe",
+        "confidence": 0.5978,
+        "description": "Code editor / development environment",
+        "top_scores": {
+          "code_editor": 0.2978,
+          "normal_terminal": 0.1865,
+          "dark_web": 0.0436,
+          "hacking_terminal": 0.0359,
+          "hacking_os_desktop": 0.0316
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "cmd"
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "attack"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.85,
+          "source": "ocr",
+          "details": "reverse shell"
+        },
+        {
+          "action_type": "code_editing",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "import "
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.6592,
+        "fused_confidence": 0.8989,
+        "risk_level": "high",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.765,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Behavioral patterns: terminal_open, tool_loaded, exploit_launched",
+          "DS evidence: Bel=0.57, Pl=0.57, uncertainty=0.00, conflict=0.46"
+        ]
+      }
+    },
+    {
+      "timestamp": 11.0,
+      "timestamp_formatted": "00:11",
+      "content_type": "email",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "typosquatting_domain",
+          "category": "phishing",
+          "severity": "high",
+          "description": "Typosquatting domain detected",
+          "matched_text": "paypa1",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "account will be suspended",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "unusual activity",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "credential_request",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Direct credential request",
+          "matched_text": "verify your account",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "unusual_sign-in_alert",
+          "category": "data_theft",
+          "severity": "medium",
+          "description": "Unusual sign-in activity detected",
+          "matched_text": "unusual activity",
+          "confidence": 0.75,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "urgency_manipulation",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Urgency-based social engineering",
+          "matched_text": "urgent",
+          "confidence": 0.7,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "urgency_manipulation",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Urgency-based social engineering",
+          "matched_text": "immediate",
+          "confidence": 0.7,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "outlook",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:11. Observed indicators may suggest Typosquatting Domain activity in email. Pattern observed: 'paypa1'. Technique reference: T1566. Confidence: 80%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: paypa1",
+        "MITRE: T1566",
+        "Pattern: account will be suspended",
+        "MITRE: T1566",
+        "Pattern: unusual activity",
+        "MITRE: T1566",
+        "Pattern: verify your account",
+        "MITRE: T1566",
+        "Pattern: unusual activity",
+        "MITRE: T1078",
+        "Pattern: urgent",
+        "MITRE: T1566",
+        "Pattern: immediate",
+        "MITRE: T1566",
+        "Pattern: outlook"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 1.0,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.746,
+          "dark_web": 0.0232,
+          "ransomware_screen": 0.0153,
+          "login_page": 0.0099,
+          "hacking_terminal": 0.0039
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "phish"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.75,
+          "source": "ocr",
+          "details": "@email.com"
+        },
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "suspended"
+        },
+        {
+          "action_type": "phishing_setup",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "phish"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.7409,
+        "visual_score": 0.7,
+        "behavioral_score": 0.64,
+        "modality_agreement": 0.9327,
+        "confirmation_bonus": 0.2174,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: typosquatting_domain, account_threat, account_threat",
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: tool_loaded, target_entered, failed_authentication",
+          "Cross-modal confirmation boost: +22%",
+          "DS evidence: Bel=0.87, Pl=0.87, uncertainty=0.00, conflict=0.33"
+        ]
+      }
+    },
+    {
+      "timestamp": 13.0,
+      "timestamp_formatted": "00:13",
+      "content_type": "banking (PayPal)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "typosquatting_domain",
+          "category": "phishing",
+          "severity": "high",
+          "description": "Typosquatting domain detected",
+          "matched_text": "paypa1",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "account will be suspended",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "unusual activity",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "credential_request",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Direct credential request",
+          "matched_text": "verify your account",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "unusual_sign-in_alert",
+          "category": "data_theft",
+          "severity": "medium",
+          "description": "Unusual sign-in activity detected",
+          "matched_text": "unusual activity",
+          "confidence": 0.75,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "urgency_manipulation",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Urgency-based social engineering",
+          "matched_text": "urgent",
+          "confidence": 0.7,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "urgency_manipulation",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Urgency-based social engineering",
+          "matched_text": "immediate",
+          "confidence": 0.7,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "outlook",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:13. Observed indicators may suggest Typosquatting Domain activity in banking (PayPal). Pattern observed: 'paypa1'. Technique reference: T1566. Confidence: 80%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: paypa1",
+        "MITRE: T1566",
+        "Pattern: account will be suspended",
+        "MITRE: T1566",
+        "Pattern: unusual activity",
+        "MITRE: T1566",
+        "Pattern: verify your account",
+        "MITRE: T1566",
+        "Pattern: unusual activity",
+        "MITRE: T1078",
+        "Pattern: urgent",
+        "MITRE: T1566",
+        "Pattern: immediate",
+        "MITRE: T1566",
+        "Pattern: outlook"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 1.0,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.7078,
+          "dark_web": 0.0336,
+          "login_page": 0.0123,
+          "ransomware_screen": 0.0105,
+          "hacking_terminal": 0.0044
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "phish"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "@paypal.com"
+        },
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "suspended"
+        },
+        {
+          "action_type": "phishing_setup",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "phish"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.9897,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.7409,
+        "visual_score": 0.7,
+        "behavioral_score": 0.64,
+        "modality_agreement": 0.9327,
+        "confirmation_bonus": 0.2174,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: typosquatting_domain, account_threat, account_threat",
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: tool_loaded, target_entered, failed_authentication",
+          "Cross-modal confirmation boost: +22%",
+          "DS evidence: Bel=0.88, Pl=0.88, uncertainty=0.00, conflict=0.37"
+        ]
+      }
+    },
+    {
+      "timestamp": 16.0,
+      "timestamp_formatted": "00:16",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter your email and password: email: password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login page chrome /192.168.1.100 /login/facebook",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "social_media_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Social media accessed - normal activity",
+          "matched_text": "facebook",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:16. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: enter your email and password: email: password",
+        "Pattern: login page chrome /192.168.1.100 /login/facebook",
+        "Pattern: facebook"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.6179,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.3179,
+          "phishing_page": 0.1496,
+          "normal_desktop": 0.0751,
+          "hacking_os_desktop": 0.0568,
+          "hacking_terminal": 0.0526
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "phish"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "192.168.1.100"
+        },
+        {
+          "action_type": "credentials_visible",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "password:"
+        },
+        {
+          "action_type": "phishing_setup",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "phish"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "facebook"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2426,
+        "fused_confidence": 0.9201,
+        "risk_level": "low",
+        "ocr_score": 0.0486,
+        "visual_score": 0.1236,
+        "behavioral_score": 0.56,
+        "modality_agreement": 0.3083,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Behavioral patterns: tool_loaded, target_entered, credentials_visible",
+          "DS evidence: Bel=0.10, Pl=0.13, uncertainty=0.03, conflict=0.41"
+        ]
+      }
+    },
+    {
+      "timestamp": 21.0,
+      "timestamp_formatted": "00:21",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "keylogger_import",
+          "category": "malware",
+          "severity": "high",
+          "description": "Python keylogger library import",
+          "matched_text": "from pynput",
+          "confidence": 0.85,
+          "mitre_technique": "T1056"
+        },
+        {
+          "type": "keylogger_import",
+          "category": "malware",
+          "severity": "high",
+          "description": "Python keylogger library import",
+          "matched_text": "import keyboard",
+          "confidence": 0.85,
+          "mitre_technique": "T1056"
+        },
+        {
+          "type": "keyboard_hook",
+          "category": "malware",
+          "severity": "high",
+          "description": "Keyboard event hooking code",
+          "matched_text": "on_press",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1056"
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:21. Observed indicators may suggest Keylogger Import activity in terminal. Pattern observed: 'from pynput'. Technique reference: T1056. Confidence: 85%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: from pynput",
+        "MITRE: T1056",
+        "Pattern: import keyboard",
+        "MITRE: T1056",
+        "Pattern: on_press",
+        "MITRE: T1056"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.4673,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.268,
+          "hacking_terminal": 0.1683,
+          "hacking_os_desktop": 0.0763,
+          "network_scanner": 0.0478,
+          "code_editor": 0.0296
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "# "
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        },
+        {
+          "action_type": "code_editing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "import "
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.6882,
+        "fused_confidence": 0.9306,
+        "risk_level": "high",
+        "ocr_score": 0.7781,
+        "visual_score": 0.0,
+        "behavioral_score": 0.36,
+        "modality_agreement": 0.5819,
+        "confirmation_bonus": 0.1186,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: keylogger_import, keylogger_import, keyboard_hook",
+          "Behavioral patterns: terminal_open, file_download, code_editing",
+          "Cross-modal confirmation boost: +12%",
+          "DS evidence: Bel=0.42, Pl=0.42, uncertainty=0.00, conflict=0.46"
+        ]
+      }
+    },
+    {
+      "timestamp": 26.0,
+      "timestamp_formatted": "00:26",
+      "content_type": "social_media (Reddit)",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:26. User viewing Reddit. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.2568,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.1955,
+          "normal_terminal": 0.1648,
+          "dark_web": 0.1377,
+          "code_editor": 0.045,
+          "hacking_os_desktop": 0.0422
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "# "
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "rce"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "pip install"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.8853,
+        "fused_confidence": 0.7284,
+        "risk_level": "critical",
+        "ocr_score": 0.0,
+        "visual_score": 0.2311,
+        "behavioral_score": 0.9,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Behavioral patterns: terminal_open, exploit_launched, file_download",
+          "DS evidence: Bel=0.88, Pl=0.88, uncertainty=0.00, conflict=0.18"
+        ]
+      }
+    },
+    {
+      "timestamp": 31.0,
+      "timestamp_formatted": "00:31",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:31. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.5953,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.2953,
+          "normal_terminal": 0.1155,
+          "hacking_os_desktop": 0.0576,
+          "normal_application": 0.0554,
+          "hacking_terminal": 0.0522
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.1641,
+        "fused_confidence": 0.7477,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.4167,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.11, Pl=0.26, uncertainty=0.15, conflict=0.18"
+        ]
+      }
+    },
+    {
+      "timestamp": 33.0,
+      "timestamp_formatted": "00:33",
+      "content_type": "email",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Normal email activity at 00:33. User appears to be checking their inbox. No suspicious patterns observed.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.5773,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.2773,
+          "normal_terminal": 0.1101,
+          "hacking_terminal": 0.0685,
+          "hacking_os_desktop": 0.0681,
+          "normal_application": 0.0395
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.1564,
+        "fused_confidence": 0.7386,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.4041,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.10, Pl=0.26, uncertainty=0.15, conflict=0.17"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "CRITICAL: Malware activity detected. Immediately isolate the system and perform full antivirus scan.",
+    "MEDIUM: Phishing content detected. Verify all URLs and sender addresses before clicking links.",
+    "HIGH: Data exfiltration indicators found. Audit sensitive data access and review outbound traffic."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 27,
+    "unique_action_types": 10,
+    "action_breakdown": {
+      "terminal_open": 4,
+      "tool_loaded": 5,
+      "exploit_launched": 3,
+      "file_download": 3,
+      "code_editing": 2,
+      "target_entered": 3,
+      "failed_authentication": 2,
+      "phishing_setup": 3,
+      "credentials_visible": 1,
+      "social_media_access": 1
+    },
+    "sequences_detected": 6,
+    "sequences": [
+      {
+        "name": "Privilege Escalation Sequence",
+        "severity": "critical",
+        "confidence": 0.75,
+        "time_span": "5.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1068",
+          "T1548"
+        ]
+      },
+      {
+        "name": "Social Media Account Takeover",
+        "severity": "critical",
+        "confidence": 0.7233,
+        "time_span": "15.0s",
+        "steps_matched": 4,
+        "mitre": [
+          "T1110",
+          "T1078"
+        ]
+      },
+      {
+        "name": "Brute Force Attack Sequence",
+        "severity": "critical",
+        "confidence": 0.6567,
+        "time_span": "20.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1110",
+          "T1110.001",
+          "T1110.003"
+        ]
+      },
+      {
+        "name": "Malware Deployment Sequence",
+        "severity": "high",
+        "confidence": 0.7917,
+        "time_span": "5.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1204",
+          "T1059"
+        ]
+      },
+      {
+        "name": "Network Reconnaissance Sequence",
+        "severity": "high",
+        "confidence": 0.75,
+        "time_span": "5.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1046",
+          "T1595",
+          "T1190"
+        ]
+      },
+      {
+        "name": "Data Exfiltration Sequence",
+        "severity": "high",
+        "confidence": 0.65,
+        "time_span": "10.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1041",
+          "T1567",
+          "T1048"
+        ]
+      }
+    ],
+    "behavioral_threat_score": 0.6462859175170899
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 1.0,
+    "fused_confidence": 0.8758,
+    "modality_contributions": {
+      "ocr": 0.2643,
+      "visual": 0.2862,
+      "behavioral": 0.5094
+    },
+    "modality_agreement": 0.4173,
+    "attack_sequences_detected": 6,
+    "visual_threats_detected": 4,
+    "text_threats_detected": 3,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 100%) across 9 frames. 7 frames flagged as suspicious. Contributing signals: text patterns (26%), visual analysis (29%), behavioral patterns (51%). Temporal analysis detected 6 attack sequence(s), indicating coordinated malicious activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.3,
+      "novelty_features": true
+    }
+  }
+}

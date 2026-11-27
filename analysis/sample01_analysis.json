@@ -1,0 +1,704 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:38:57.392193",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\e2ec0483_sample01.mp4",
+    "video_duration": "12.7s",
+    "video_resolution": "1916x958",
+    "processing_time": "22.4s",
+    "frames_analyzed": 8
+  },
+  "summary": {
+    "overall_risk_level": "MEDIUM",
+    "risk_score": 56,
+    "video_summary": "This video appears mostly normal with some minor indicators noted. The flagged items are likely routine activity but have been logged for completeness. No immediate action appears necessary.\n\nAnalyzed 8 frames, found potential indicators in 3.",
+    "unique_threats": 1,
+    "total_occurrences": 6,
+    "detected_applications": [
+      "Gmail"
+    ],
+    "threat_breakdown": {
+      "phishing": 1
+    },
+    "severity_breakdown": {
+      "medium": 1
+    },
+    "safe_frames": 5,
+    "threat_frames": 3
+  },
+  "unique_threats": [
+    {
+      "type": "account_threat",
+      "name": "Account Threat",
+      "category": "phishing",
+      "severity": "medium",
+      "description": "Account threat manipulation",
+      "mitre_technique": "T1566",
+      "occurrences": 3,
+      "first_seen": 7.6,
+      "last_seen": 12.0,
+      "timestamp_range": "0:07-0:12"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "sign in iges gmail sign up gmail inbox gmail online inbox (2,758) davidjaisonzk4@gmailcom gmail maillgoogle",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udd12 Sensitive context at 00:00. User viewing Gmail. Activity appears normal.",
+      "evidence_markers": [
+        "Pattern: sign in iges gmail sign up gmail inbox gmail onlin",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.9193,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.6193,
+          "code_editor": 0.0773,
+          "hacking_os_desktop": 0.0465,
+          "normal_terminal": 0.022,
+          "hacking_terminal": 0.0193
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2708,
+        "fused_confidence": 0.9731,
+        "risk_level": "low",
+        "ocr_score": 0.0452,
+        "visual_score": 0.6435,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.03, Pl=0.04, uncertainty=0.00, conflict=0.46"
+        ]
+      }
+    },
+    {
+      "timestamp": 0.8333333333333334,
+      "timestamp_formatted": "00:00",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login - gmail google",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: login - gmail google",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.7831,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.4831,
+          "code_editor": 0.111,
+          "normal_terminal": 0.0356,
+          "hacking_terminal": 0.0312,
+          "browser": 0.0223
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1788,
+        "fused_confidence": 0.9936,
+        "risk_level": "safe",
+        "ocr_score": 0.0428,
+        "visual_score": 0.5482,
+        "behavioral_score": 0.065,
+        "modality_agreement": 0.3259,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.04, Pl=0.05, uncertainty=0.01, conflict=0.32"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.8333333333333335,
+      "timestamp_formatted": "00:02",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login - gmail_ google",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login gmail gmail is email that's intuitive, efficient; and useful. 15 gb of storage, less spam; and mobile access. google",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:02. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: login - gmail_ google",
+        "Pattern: login gmail gmail is email that's intuitive, effic",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.9241,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.6241,
+          "hacking_terminal": 0.0404,
+          "code_editor": 0.0371,
+          "normal_terminal": 0.0238,
+          "network_scanner": 0.0122
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2879,
+        "fused_confidence": 1.0,
+        "risk_level": "low",
+        "ocr_score": 0.0486,
+        "visual_score": 0.6469,
+        "behavioral_score": 0.065,
+        "modality_agreement": 0.3279,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.06, Pl=0.07, uncertainty=0.00, conflict=0.47"
+        ]
+      }
+    },
+    {
+      "timestamp": 3.6,
+      "timestamp_formatted": "00:03",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:03. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.5129,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.2502,
+          "browser": 0.1188,
+          "login_page": 0.1071,
+          "dark_web": 0.1058,
+          "normal_desktop": 0.0293
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.096,
+        "fused_confidence": 0.8035,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.359,
+        "behavioral_score": 0.065,
+        "modality_agreement": 0.3253,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: phishing_page",
+          "DS evidence: Bel=0.04, Pl=0.11, uncertainty=0.06, conflict=0.13"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.6,
+      "timestamp_formatted": "00:05",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:05. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.4842,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.287,
+          "hacking_os_desktop": 0.1884,
+          "normal_application": 0.1668,
+          "browser": 0.146,
+          "login_page": 0.0324
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0265,
+        "fused_confidence": 0.8584,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0,
+        "behavioral_score": 0.065,
+        "modality_agreement": 0.97,
+        "confirmation_bonus": 0.0,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.01, Pl=0.05, uncertainty=0.03, conflict=0.05"
+        ]
+      }
+    },
+    {
+      "timestamp": 7.6,
+      "timestamp_formatted": "00:07",
+      "content_type": "email (Gmail)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "security alert",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:07. Activity may warrant review: Account Threat. Observed indicator: 'security alert'. Confidence: 75%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: security alert",
+        "MITRE: T1566",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.302,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.1879,
+          "normal_application": 0.1308,
+          "code_editor": 0.1186,
+          "browser": 0.1109,
+          "normal_desktop": 0.0907
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "# "
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.5201,
+        "fused_confidence": 0.799,
+        "risk_level": "medium",
+        "ocr_score": 0.3802,
+        "visual_score": 0.2114,
+        "behavioral_score": 0.56,
+        "modality_agreement": 0.3171,
+        "confirmation_bonus": 0.0988,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: account_threat, email_service_accessed",
+          "Behavioral patterns: terminal_open, target_entered, social_media_access",
+          "Cross-modal confirmation boost: +10%",
+          "DS evidence: Bel=0.38, Pl=0.44, uncertainty=0.06, conflict=0.34"
+        ]
+      }
+    },
+    {
+      "timestamp": 9.633333333333333,
+      "timestamp_formatted": "00:09",
+      "content_type": "email (Gmail)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "security alert",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:09. Activity may warrant review: Account Threat. Observed indicator: 'security alert'. Confidence: 75%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: security alert",
+        "MITRE: T1566",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_application",
+        "threat_level": "safe",
+        "confidence": 0.273,
+        "description": "Normal application usage",
+        "top_scores": {
+          "normal_application": 0.1751,
+          "code_editor": 0.1571,
+          "dark_web": 0.1261,
+          "normal_desktop": 0.0897,
+          "browser": 0.0896
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "# "
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.85,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.5602,
+        "fused_confidence": 0.8029,
+        "risk_level": "medium",
+        "ocr_score": 0.3802,
+        "visual_score": 0.0,
+        "behavioral_score": 0.595,
+        "modality_agreement": 0.7853,
+        "confirmation_bonus": 0.1339,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: account_threat, email_service_accessed",
+          "Behavioral patterns: terminal_open, target_entered, social_media_access",
+          "Cross-modal confirmation boost: +13%",
+          "DS evidence: Bel=0.39, Pl=0.44, uncertainty=0.05, conflict=0.37"
+        ]
+      }
+    },
+    {
+      "timestamp": 12.0,
+      "timestamp_formatted": "00:12",
+      "content_type": "email (Gmail)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "account_threat",
+          "category": "phishing",
+          "severity": "medium",
+          "description": "Account threat manipulation",
+          "matched_text": "security alert",
+          "confidence": 0.75,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a1 POSSIBLE CONCERN at 00:12. Activity may warrant review: Account Threat. Observed indicator: 'security alert'. Confidence: 75%. Consider reviewing in context.",
+      "evidence_markers": [
+        "Pattern: security alert",
+        "MITRE: T1566",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_application",
+        "threat_level": "safe",
+        "confidence": 0.3114,
+        "description": "Normal application usage",
+        "top_scores": {
+          "normal_application": 0.171,
+          "normal_desktop": 0.1208,
+          "code_editor": 0.1084,
+          "browser": 0.1083,
+          "dark_web": 0.1008
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "# "
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.85,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.5551,
+        "fused_confidence": 0.8157,
+        "risk_level": "medium",
+        "ocr_score": 0.3802,
+        "visual_score": 0.0,
+        "behavioral_score": 0.595,
+        "modality_agreement": 0.7853,
+        "confirmation_bonus": 0.1339,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: account_threat, email_service_accessed",
+          "Behavioral patterns: terminal_open, target_entered, social_media_access",
+          "Cross-modal confirmation boost: +13%",
+          "DS evidence: Bel=0.38, Pl=0.42, uncertainty=0.05, conflict=0.38"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "MEDIUM: Phishing content detected. Verify all URLs and sender addresses before clicking links."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 21,
+    "unique_action_types": 4,
+    "action_breakdown": {
+      "normal_browsing": 8,
+      "social_media_access": 7,
+      "terminal_open": 3,
+      "target_entered": 3
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.0
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "medium",
+    "overall_risk_score": 0.4857,
+    "fused_confidence": 0.8808,
+    "modality_contributions": {
+      "ocr": 0.1684,
+      "visual": 0.3011,
+      "behavioral": 0.2512
+    },
+    "modality_agreement": 0.4796,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 4,
+    "text_threats_detected": 3,
+    "fusion_summary": "Multi-modal fusion analysis detected MEDIUM risk level (score: 49%) across 8 frames. 5 frames flagged as suspicious. Contributing signals: text patterns (17%), visual analysis (30%), behavioral patterns (25%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

@@ -1,0 +1,933 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:43:36.023155",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\90c93f8f_sample02.mp4",
+    "video_duration": "24.2s",
+    "video_resolution": "1920x1018",
+    "processing_time": "67.7s",
+    "frames_analyzed": 18
+  },
+  "summary": {
+    "overall_risk_level": "MEDIUM",
+    "risk_score": 53,
+    "video_summary": "This video appears to show normal activity. The user is performing routine tasks without any suspicious indicators. No concerning patterns were detected during the analysis.\n\nAll 18 analyzed frames showed normal user activity.",
+    "unique_threats": 0,
+    "total_occurrences": 0,
+    "detected_applications": [],
+    "threat_breakdown": {},
+    "severity_breakdown": {},
+    "safe_frames": 16,
+    "threat_frames": 2
+  },
+  "unique_threats": [],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.7891,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.4891,
+          "dark_web": 0.0475,
+          "normal_desktop": 0.0425,
+          "hacking_os_desktop": 0.0168,
+          "normal_application": 0.0074
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0086,
+        "fused_confidence": 0.9297,
+        "risk_level": "safe",
+        "ocr_score": 0.035,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.00, uncertainty=0.00, conflict=0.02"
+        ]
+      }
+    },
+    {
+      "timestamp": 0.5333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_application",
+        "threat_level": "safe",
+        "confidence": 0.1802,
+        "description": "Normal application usage",
+        "top_scores": {
+          "normal_application": 0.1559,
+          "network_scanner": 0.1437,
+          "browser": 0.0742,
+          "dark_web": 0.05,
+          "hacking_os_desktop": 0.0454
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.5401,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.16, uncertainty=0.16, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 1.2333333333333334,
+      "timestamp_formatted": "00:01",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login?rart-angoxcdapofv2ts241p91fgvsnabr_figezanurwrutaklpxfzaezqckc3cwd3k_czf: sign in google",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "sign in google",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:01. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: login?rart-angoxcdapofv2ts241p91fgvsnabr_figezanur",
+        "Pattern: sign in google"
+      ],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.8201,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.5201,
+          "ransomware_screen": 0.1007,
+          "network_scanner": 0.0775,
+          "browser": 0.0565,
+          "hacking_terminal": 0.0142
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1892,
+        "fused_confidence": 0.94,
+        "risk_level": "safe",
+        "ocr_score": 0.0456,
+        "visual_score": 0.5741,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.02, Pl=0.03, uncertainty=0.01, conflict=0.37"
+        ]
+      }
+    },
+    {
+      "timestamp": 1.8333333333333333,
+      "timestamp_formatted": "00:01",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:01. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_application",
+        "threat_level": "safe",
+        "confidence": 0.46,
+        "description": "Normal application usage",
+        "top_scores": {
+          "normal_application": 0.2068,
+          "normal_terminal": 0.0948,
+          "code_editor": 0.0845,
+          "hacking_terminal": 0.0802,
+          "network_scanner": 0.0791
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "file_download",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "download"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1347,
+        "fused_confidence": 0.73,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.24,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.11, Pl=0.23, uncertainty=0.12, conflict=0.09"
+        ]
+      }
+    },
+    {
+      "timestamp": 3.8333333333333335,
+      "timestamp_formatted": "00:03",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:03. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "code_editor",
+        "threat_level": "safe",
+        "confidence": 0.1439,
+        "description": "Code editor / development environment",
+        "top_scores": {
+          "code_editor": 0.1423,
+          "network_scanner": 0.1415,
+          "hacking_terminal": 0.115,
+          "normal_terminal": 0.0864,
+          "browser": 0.0463
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "file_download",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "download"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        },
+        {
+          "action_type": "code_editing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:code_editor"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1568,
+        "fused_confidence": 0.572,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.24,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.17, Pl=0.35, uncertainty=0.18, conflict=0.03"
+        ]
+      }
+    },
+    {
+      "timestamp": 4.333333333333333,
+      "timestamp_formatted": "00:04",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:04. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.9662,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.6662,
+          "dark_web": 0.0169,
+          "phishing_page": 0.0147,
+          "hacking_os_desktop": 0.0131,
+          "login_page": 0.0076
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "rce"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.4318,
+        "fused_confidence": 1.0,
+        "risk_level": "medium",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.72,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Behavioral patterns: exploit_launched, normal_browsing",
+          "DS evidence: Bel=0.08, Pl=0.08, uncertainty=0.00, conflict=0.70"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.333333333333333,
+      "timestamp_formatted": "00:06",
+      "content_type": "website",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:06. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.9153,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.6153,
+          "dark_web": 0.0217,
+          "phishing_page": 0.019,
+          "hacking_os_desktop": 0.009,
+          "login_page": 0.007
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "rce"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.5214,
+        "fused_confidence": 1.0,
+        "risk_level": "medium",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.72,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Behavioral patterns: exploit_launched, normal_browsing",
+          "DS evidence: Bel=0.18, Pl=0.18, uncertainty=0.00, conflict=0.66"
+        ]
+      }
+    },
+    {
+      "timestamp": 8.333333333333334,
+      "timestamp_formatted": "00:08",
+      "content_type": "website",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:08. User is viewing website content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.9082,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.6082,
+          "phishing_page": 0.0211,
+          "login_page": 0.0157,
+          "hacking_os_desktop": 0.0145,
+          "dark_web": 0.0096
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "rce"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.4762,
+        "fused_confidence": 1.0,
+        "risk_level": "medium",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.72,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Behavioral patterns: exploit_launched, normal_browsing",
+          "DS evidence: Bel=0.19, Pl=0.19, uncertainty=0.00, conflict=0.65"
+        ]
+      }
+    },
+    {
+      "timestamp": 10.333333333333334,
+      "timestamp_formatted": "00:10",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:10. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.6112,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.3112,
+          "phishing_page": 0.0453,
+          "code_editor": 0.0397,
+          "login_page": 0.0278,
+          "normal_terminal": 0.0275
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.5806,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.21, uncertainty=0.21, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 14.533333333333333,
+      "timestamp_formatted": "00:14",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:14. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.5398,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.2398,
+          "normal_desktop": 0.0547,
+          "network_scanner": 0.0502,
+          "social_media": 0.0443,
+          "code_editor": 0.0406
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.5449,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.25, uncertainty=0.25, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 16.633333333333333,
+      "timestamp_formatted": "00:16",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:16. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.6102,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.3102,
+          "dark_web": 0.079,
+          "phishing_page": 0.0468,
+          "social_media": 0.0297,
+          "login_page": 0.0263
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.5801,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.21, uncertainty=0.21, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 18.633333333333333,
+      "timestamp_formatted": "00:18",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:18. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.8169,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.5169,
+          "dark_web": 0.1705,
+          "network_scanner": 0.1219,
+          "phishing_page": 0.0245,
+          "browser": 0.0064
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.1514,
+        "fused_confidence": 0.9169,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.1634,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.13, Pl=0.32, uncertainty=0.18, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 19.4,
+      "timestamp_formatted": "00:19",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:19. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.6428,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.3428,
+          "network_scanner": 0.2241,
+          "code_editor": 0.063,
+          "login_page": 0.0249,
+          "browser": 0.0144
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.3857,
+        "fused_confidence": 0.7428,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.45,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.29, Pl=0.65, uncertainty=0.36, conflict=0.00",
+          "\u26a0\ufe0f Conflicting Signals \u2014 Human Review Recommended"
+        ]
+      }
+    },
+    {
+      "timestamp": 19.9,
+      "timestamp_formatted": "00:19",
+      "content_type": "application",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:19. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.7648,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.4648,
+          "network_scanner": 0.231,
+          "login_page": 0.02,
+          "hacking_terminal": 0.0047,
+          "hacking_os_desktop": 0.003
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.535,
+        "fused_confidence": 0.8648,
+        "risk_level": "medium",
+        "ocr_score": 0.0,
+        "visual_score": 0.5354,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.41, Pl=0.64, uncertainty=0.24, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 20.666666666666668,
+      "timestamp_formatted": "00:20",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:20. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "code_editor",
+        "threat_level": "safe",
+        "confidence": 0.9017,
+        "description": "Code editor / development environment",
+        "top_scores": {
+          "code_editor": 0.6017,
+          "dark_web": 0.0536,
+          "hacking_os_desktop": 0.0471,
+          "normal_terminal": 0.0453,
+          "phishing_page": 0.0218
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "code_editing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:code_editor"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0695,
+        "fused_confidence": 0.7759,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.2025,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.01, Pl=0.07, uncertainty=0.06, conflict=0.08"
+        ]
+      }
+    },
+    {
+      "timestamp": 21.166666666666668,
+      "timestamp_formatted": "00:21",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:21. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.4053,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.1693,
+          "code_editor": 0.1196,
+          "dark_web": 0.0513,
+          "normal_application": 0.0479,
+          "phishing_page": 0.0355
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.4776,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.33, uncertainty=0.33, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 21.666666666666668,
+      "timestamp_formatted": "00:21",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:21. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "code_editor",
+        "threat_level": "safe",
+        "confidence": 0.887,
+        "description": "Code editor / development environment",
+        "top_scores": {
+          "code_editor": 0.587,
+          "dark_web": 0.0585,
+          "normal_terminal": 0.0405,
+          "hacking_os_desktop": 0.0401,
+          "phishing_page": 0.0188
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "code_editing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:code_editor"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0701,
+        "fused_confidence": 0.7685,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.2025,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.01, Pl=0.08, uncertainty=0.07, conflict=0.08"
+        ]
+      }
+    },
+    {
+      "timestamp": 23.666666666666668,
+      "timestamp_formatted": "00:23",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:23. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.6289,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.3289,
+          "phishing_page": 0.114,
+          "dark_web": 0.0802,
+          "code_editor": 0.064,
+          "login_page": 0.0562
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.5895,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.20, uncertainty=0.20, conflict=0.00"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "No threats detected. Continue following security best practices."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 21,
+    "unique_action_types": 4,
+    "action_breakdown": {
+      "normal_browsing": 13,
+      "file_download": 2,
+      "code_editing": 3,
+      "exploit_launched": 3
+    },
+    "sequences_detected": 1,
+    "sequences": [
+      {
+        "name": "Malware Deployment Sequence",
+        "severity": "high",
+        "confidence": 0.7928,
+        "time_span": "4.3s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1204",
+          "T1059"
+        ]
+      }
+    ],
+    "behavioral_threat_score": 0.4957507620182037
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "medium",
+    "overall_risk_score": 0.5767,
+    "fused_confidence": 0.753,
+    "modality_contributions": {
+      "ocr": 0.0045,
+      "visual": 0.0957,
+      "behavioral": 0.1692
+    },
+    "modality_agreement": 0.4722,
+    "attack_sequences_detected": 1,
+    "visual_threats_detected": 3,
+    "text_threats_detected": 0,
+    "fusion_summary": "Multi-modal fusion analysis detected MEDIUM risk level (score: 58%) across 18 frames. 5 frames flagged as suspicious. Contributing signals: behavioral patterns (17%). Temporal analysis detected 1 attack sequence(s), indicating coordinated malicious activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.15,
+      "novelty_features": true
+    }
+  }
+}

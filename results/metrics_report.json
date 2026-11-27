@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "videos_evaluated": 15,
+    "total_frames": 107,
+    "overall_accuracy": 0.9065,
+    "macro_precision": 0.8829,
+    "macro_recall": 0.8256,
+    "macro_f1": 0.8438,
+    "macro_specificity": 0.9877
+  },
+  "per_class": {
+    "safe": {
+      "tp": 69,
+      "fp": 4,
+      "fn": 4,
+      "tn": 30,
+      "precision": 0.9452,
+      "recall": 0.9452,
+      "f1": 0.9452,
+      "specificity": 0.8824,
+      "accuracy": 0.9252
+    },
+    "malware": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 3,
+      "tn": 98,
+      "precision": 0.8333,
+      "recall": 0.625,
+      "f1": 0.7143,
+      "specificity": 0.9899,
+      "accuracy": 0.9626
+    },
+    "network_attack": {
+      "tp": 9,
+      "fp": 4,
+      "fn": 1,
+      "tn": 93,
+      "precision": 0.6923,
+      "recall": 0.9,
+      "f1": 0.7826,
+      "specificity": 0.9588,
+      "accuracy": 0.9533
+    },
+    "phishing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "tn": 100,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f1": 0.8333,
+      "specificity": 1.0,
+      "accuracy": 0.9813
+    },
+    "data_theft": {
+      "tp": 8,
+      "fp": 1,
+      "fn": 1,
+      "tn": 97,
+      "precision": 0.8889,
+      "recall": 0.8889,
+      "f1": 0.8889,
+      "specificity": 0.9898,
+      "accuracy": 0.9813
+    },
+    "social_engineering": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 106,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "per_video": [
+    {
+      "video": "e2ec0483_sample01.mp4",
+      "frames": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "video": "90c93f8f_sample02.mp4",
+      "frames": 18,
+      "correct": 16,
+      "accuracy": 0.8889
+    },
+    {
+      "video": "7d852606_sample03.mp4",
+      "frames": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "video": "830dc6e8_sample04.mp4",
+      "frames": 11,
+      "correct": 11,
+      "accuracy": 1.0
+    },
+    {
+      "video": "ad06e40c_sample05.mp4",
+      "frames": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    {
+      "video": "a71462ce_Video01_BruteForce.mp4",
+      "frames": 7,
+      "correct": 6,
+      "accuracy": 0.8571
+    },
+    {
+      "video": "49d08f63_Video02_CyberThreats.mp4",
+      "frames": 9,
+      "correct": 8,
+      "accuracy": 0.8889
+    },
+    {
+      "video": "148f5c0b_Video03_BruteForce.mp4",
+      "frames": 11,
+      "correct": 9,
+      "accuracy": 0.8182
+    },
+    {
+      "video": "784df70d_Video08_synth_phishing_url.mp4",
+      "frames": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "video": "6aa57cbf_Video09_synth_ransomware.mp4",
+      "frames": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "video": "655d1510_Video10_social_engineering.mp4",
+      "frames": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "video": "0eca857c_Video12_phishing_emails.mp4",
+      "frames": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "video": "fbe72164_Video13_terminal_threats.mp4",
+      "frames": 6,
+      "correct": 5,
+      "accuracy": 0.8333
+    },
+    {
+      "video": "46c8f23c_Video14_social_engineering.mp4",
+      "frames": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "video": "4f54ca7f_Video15_ransomware.mp4",
+      "frames": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    }
+  ]
+}

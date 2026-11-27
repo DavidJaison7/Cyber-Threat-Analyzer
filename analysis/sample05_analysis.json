@@ -1,0 +1,474 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:50:23.536167",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\ad06e40c_sample05.mp4",
+    "video_duration": "10.5s",
+    "video_resolution": "1920x1080",
+    "processing_time": "43.9s",
+    "frames_analyzed": 9
+  },
+  "summary": {
+    "overall_risk_level": "LOW",
+    "risk_score": 31,
+    "video_summary": "This video appears to show normal activity. The user is performing routine tasks without any suspicious indicators. No concerning patterns were detected during the analysis.\n\nAll 9 analyzed frames showed normal user activity.",
+    "unique_threats": 0,
+    "total_occurrences": 0,
+    "detected_applications": [
+      "Steam"
+    ],
+    "threat_breakdown": {},
+    "severity_breakdown": {},
+    "safe_frames": 9,
+    "threat_frames": 0
+  },
+  "unique_threats": [],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:00. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.456,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.2241,
+          "normal_application": 0.1675,
+          "browser": 0.1215,
+          "phishing_page": 0.1082,
+          "login_page": 0.0492
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.678,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.11, uncertainty=0.11, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 0.7666666666666667,
+      "timestamp_formatted": "00:00",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:00. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.6789,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.3789,
+          "normal_desktop": 0.1338,
+          "dark_web": 0.0585,
+          "normal_application": 0.0317,
+          "hacking_os_desktop": 0.0235
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.7894,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.06, uncertainty=0.06, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 1.5333333333333334,
+      "timestamp_formatted": "00:01",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:01. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.7775,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.4775,
+          "browser": 0.1787,
+          "normal_desktop": 0.1431,
+          "hacking_os_desktop": 0.024,
+          "normal_application": 0.01
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2911,
+        "fused_confidence": 0.8138,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.5442,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.20, Pl=0.31, uncertainty=0.11, conflict=0.28"
+        ]
+      }
+    },
+    {
+      "timestamp": 3.533333333333333,
+      "timestamp_formatted": "00:03",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:03. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "normal_desktop",
+        "threat_level": "safe",
+        "confidence": 0.6821,
+        "description": "Normal desktop environment",
+        "top_scores": {
+          "normal_desktop": 0.3821,
+          "dark_web": 0.1675,
+          "browser": 0.1103,
+          "hacking_os_desktop": 0.0663,
+          "normal_application": 0.0338
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.7911,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.06, uncertainty=0.06, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 4.966666666666667,
+      "timestamp_formatted": "00:04",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:04. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.8016,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.5016,
+          "browser": 0.1023,
+          "normal_desktop": 0.0569,
+          "hacking_os_desktop": 0.0311,
+          "normal_application": 0.0138
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.3155,
+        "fused_confidence": 0.8258,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.5611,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.22, Pl=0.32, uncertainty=0.10, conflict=0.29"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.6,
+      "timestamp_formatted": "00:05",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:05. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.615,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.3304,
+          "browser": 0.1881,
+          "normal_desktop": 0.0866,
+          "normal_application": 0.0561,
+          "hacking_os_desktop": 0.0261
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.1738,
+        "fused_confidence": 0.7325,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.4305,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.11, Pl=0.27, uncertainty=0.16, conflict=0.17"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.933333333333334,
+      "timestamp_formatted": "00:06",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:06. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.7512,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.4512,
+          "browser": 0.1727,
+          "phishing_page": 0.0259,
+          "login_page": 0.0211,
+          "normal_desktop": 0.0157
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2657,
+        "fused_confidence": 0.8006,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.5258,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.19, Pl=0.30, uncertainty=0.12, conflict=0.26"
+        ]
+      }
+    },
+    {
+      "timestamp": 7.433333333333334,
+      "timestamp_formatted": "00:07",
+      "content_type": "gaming (Steam)",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\ud83d\udd12 Sensitive context at 00:07. User viewing Steam. Activity appears normal.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.7328,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.4328,
+          "browser": 0.0965,
+          "ransomware_screen": 0.0243,
+          "phishing_page": 0.0228,
+          "hacking_terminal": 0.0156
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2487,
+        "fused_confidence": 0.7914,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.513,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.17, Pl=0.30, uncertainty=0.12, conflict=0.24"
+        ]
+      }
+    },
+    {
+      "timestamp": 9.433333333333334,
+      "timestamp_formatted": "00:09",
+      "content_type": "application",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:09. User is viewing application content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.6698,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.3698,
+          "phishing_page": 0.0398,
+          "hacking_os_desktop": 0.0364,
+          "network_scanner": 0.0306,
+          "ransomware_screen": 0.0216
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2042,
+        "fused_confidence": 0.7599,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.4689,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "DS evidence: Bel=0.14, Pl=0.28, uncertainty=0.15, conflict=0.20"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "No threats detected. Continue following security best practices."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 9,
+    "unique_action_types": 1,
+    "action_breakdown": {
+      "normal_browsing": 9
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.0
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "low",
+    "overall_risk_score": 0.2708,
+    "fused_confidence": 0.7758,
+    "modality_contributions": {
+      "ocr": 0.0,
+      "visual": 0.3382,
+      "behavioral": 0.0
+    },
+    "modality_agreement": 0.5,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 6,
+    "text_threats_detected": 0,
+    "fusion_summary": "Multi-modal fusion analysis detected LOW risk level (score: 27%) across 9 frames. 5 frames flagged as suspicious. Contributing signals: visual analysis (34%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

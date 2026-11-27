@@ -1,0 +1,76 @@
+{
+  "video_name": "sample10_safe_activity",
+  "duration": 20.0,
+  "label": "safe",
+  "threat_class": "safe",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 20.0,
+      "label": "safe",
+      "threat_class": "safe"
+    }
+  ],
+  "frame_annotations": [
+    {
+      "timestamp": 1.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 3.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 5.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 7.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 9.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 11.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 13.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 15.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 17.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    },
+    {
+      "timestamp": 19.0,
+      "label": "safe",
+      "threat_class": "safe",
+      "is_threat": false
+    }
+  ]
+}

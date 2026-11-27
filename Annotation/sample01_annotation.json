@@ -1,0 +1,26 @@
+{
+  "video": "sample01.mp4",
+  "duration_s": 12.8,
+  "annotations": [
+    {
+      "threat_type": "phishing",
+      "label": "Phishing",
+      "segments": [
+        {
+          "start": 7.32,
+          "end": 12.8
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0,
+      "end": 7.28
+    }
+  ],
+  "threat_types_present": [
+    "phishing"
+  ],
+  "total_segments": 2
+}

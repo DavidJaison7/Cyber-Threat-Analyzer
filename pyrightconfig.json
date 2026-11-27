@@ -1,0 +1,31 @@
+{
+    "include": ["."],
+    "root": ".",
+    "pythonVersion": "3.11",
+    "pythonPlatform": "Windows",
+    "typeCheckingMode": "off",
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none",
+    "reportOptionalMemberAccess": "none",
+    "reportGeneralTypeIssues": "none",
+    "reportAttributeAccessIssue": "none",
+    "reportArgumentType": "none",
+    "reportIndexIssue": "none",
+    "reportOperatorIssue": "none",
+    "reportCallIssue": "none",
+    "reportReturnType": "none",
+    "extraPaths": [
+        ".",
+        "./modules",
+        "C:\\Users\\David jason\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages"
+    ],
+    "venvPath": ".",
+    "venv": ".venv",
+    "exclude": [
+        ".venv",
+        "__pycache__",
+        "output",
+        "uploads",
+        "Dataset"
+    ]
+}

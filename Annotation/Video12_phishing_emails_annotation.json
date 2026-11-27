@@ -1,0 +1,30 @@
+{
+  "video": "Video12_phishing_emails.mp4",
+  "duration_s": 20,
+  "annotations": [
+    {
+      "threat_type": "phishing",
+      "label": "Phishing",
+      "segments": [
+        {
+          "start": 5.27,
+          "end": 15.17
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0.05,
+      "end": 5.01
+    },
+    {
+      "start": 15.15,
+      "end": 19.95
+    }
+  ],
+  "threat_types_present": [
+    "phishing"
+  ],
+  "total_segments": 3
+}

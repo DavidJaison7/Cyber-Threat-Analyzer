@@ -1,0 +1,375 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:25:30.316848",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\6aa57cbf_Video09_synth_ransomware.mp4",
+    "video_duration": "15.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "7.1s",
+    "frames_analyzed": 4
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 100,
+    "video_summary": "This video contains critical security indicators. The observed activity is strongly consistent with attack patterns. Immediate investigation and response is recommended.\n\nAnalyzed 4 frames, found potential indicators in 2. Potential malware indicators detected - immediate review recommended.",
+    "unique_threats": 3,
+    "total_occurrences": 3,
+    "detected_applications": [],
+    "threat_breakdown": {
+      "malware": 3
+    },
+    "severity_breakdown": {
+      "critical": 3
+    },
+    "safe_frames": 2,
+    "threat_frames": 2
+  },
+  "unique_threats": [
+    {
+      "type": "encryption_extension",
+      "name": "Encryption Extension",
+      "category": "malware",
+      "severity": "critical",
+      "description": "Encrypted file extension detected",
+      "mitre_technique": "T1486",
+      "occurrences": 1,
+      "first_seen": 6.033333333333333,
+      "last_seen": 6.033333333333333,
+      "timestamp_range": "0:06"
+    },
+    {
+      "type": "ransomware_encryption_notice",
+      "name": "Ransomware Encryption Notice",
+      "category": "malware",
+      "severity": "critical",
+      "description": "Detection of ransomware encryption notification",
+      "mitre_technique": "T1486",
+      "occurrences": 1,
+      "first_seen": 7.033333333333333,
+      "last_seen": 7.033333333333333,
+      "timestamp_range": "0:07"
+    },
+    {
+      "type": "bitcoin_ransom_demand",
+      "name": "Bitcoin Ransom Demand",
+      "category": "malware",
+      "severity": "critical",
+      "description": "Cryptocurrency ransom payment demand",
+      "mitre_technique": "T1486",
+      "occurrences": 1,
+      "first_seen": 7.033333333333333,
+      "last_seen": 7.033333333333333,
+      "timestamp_range": "0:07"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "file_manager",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing file_manager content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.4638,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.1808,
+          "normal_desktop": 0.0986,
+          "code_editor": 0.0616,
+          "normal_application": 0.0503,
+          "dark_web": 0.0393
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:browser"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.0,
+        "fused_confidence": 0.5069,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.0,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.00, Pl=0.29, uncertainty=0.29, conflict=0.00"
+        ]
+      }
+    },
+    {
+      "timestamp": 3.033333333333333,
+      "timestamp_formatted": "00:03",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:03. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.2028,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.1668,
+          "normal_terminal": 0.1488,
+          "hacking_terminal": 0.1161,
+          "hacking_os_desktop": 0.0967,
+          "network_scanner": 0.0372
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.0967,
+        "fused_confidence": 0.3028,
+        "risk_level": "safe",
+        "ocr_score": 0.0,
+        "visual_score": 0.142,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.5,
+        "confirmation_bonus": 0.0,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "DS evidence: Bel=0.03, Pl=0.83, uncertainty=0.80, conflict=0.00",
+          "\u26a0\ufe0f Conflicting Signals \u2014 Human Review Recommended"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.033333333333333,
+      "timestamp_formatted": "00:06",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "encryption_extension",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Encrypted file extension detected",
+          "matched_text": ".locked",
+          "confidence": 0.85,
+          "mitre_technique": "T1486"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:06. Activity strongly suggests encryption extension behavior. Observed pattern: '.locked'. MITRE reference: T1486. Confidence: 85%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: .locked",
+        "MITRE: T1486"
+      ],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.5645,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.2645,
+          "normal_terminal": 0.1034,
+          "dark_web": 0.0869,
+          "network_scanner": 0.0785,
+          "hacking_os_desktop": 0.0755
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.8343,
+        "fused_confidence": 0.7949,
+        "risk_level": "critical",
+        "ocr_score": 0.8075,
+        "visual_score": 0.5081,
+        "behavioral_score": 0.135,
+        "modality_agreement": 0.2335,
+        "confirmation_bonus": 0.0925,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: encryption_extension",
+          "Visual analysis: hacking_terminal",
+          "Cross-modal confirmation boost: +9%",
+          "DS evidence: Bel=0.61, Pl=0.68, uncertainty=0.07, conflict=0.29"
+        ]
+      }
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "timestamp_formatted": "00:07",
+      "content_type": "email",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "ransomware_encryption_notice",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Detection of ransomware encryption notification",
+          "matched_text": "your files have been encrypted",
+          "confidence": 0.95,
+          "mitre_technique": "T1486"
+        },
+        {
+          "type": "bitcoin_ransom_demand",
+          "category": "malware",
+          "severity": "critical",
+          "description": "Cryptocurrency ransom payment demand",
+          "matched_text": "btc bitcoin) to: bitcoin address: bciaxy2kgdygjrsqtzq2noyrf2433p83kkfjhxowlh after pay",
+          "confidence": 0.95,
+          "mitre_technique": "T1486"
+        }
+      ],
+      "caption": "\ud83d\udea8 CRITICAL INDICATOR at 00:07. Activity strongly suggests ransomware encryption notice behavior. Observed pattern: 'your files have been encrypted'. MITRE reference: T1486. Confidence: 95%. Strongly recommend immediate review.",
+      "evidence_markers": [
+        "Pattern: your files have been encrypted",
+        "MITRE: T1486",
+        "Pattern: btc bitcoin) to: bitcoin address: bciaxy2kgdygjrsq",
+        "MITRE: T1486"
+      ],
+      "visual_classification": {
+        "scene_type": "ransomware_screen",
+        "threat_level": "critical",
+        "confidence": 0.9815,
+        "description": "Ransomware lock/warning screen detected",
+        "top_scores": {
+          "ransomware_screen": 0.6815,
+          "phishing_page": 0.0028,
+          "dark_web": 0.0007,
+          "network_scanner": 0.0002,
+          "login_page": 0.0002
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "data_exfiltration",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "encrypt"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "rce"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 1.0,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 1.0,
+        "visual_score": 0.8834,
+        "behavioral_score": 0.63,
+        "modality_agreement": 0.7533,
+        "confirmation_bonus": 0.1972,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: ransomware_encryption_notice, bitcoin_ransom_demand",
+          "Visual analysis: ransomware_screen",
+          "Behavioral patterns: data_exfiltration, exploit_launched",
+          "Cross-modal confirmation boost: +20%",
+          "DS evidence: Bel=0.99, Pl=0.99, uncertainty=0.00, conflict=0.26"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [
+    {
+      "timestamp": 6.033333333333333,
+      "threat": "Encryption Extension",
+      "severity": "critical",
+      "indicator": ".locked",
+      "mitre": "T1486"
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "threat": "Ransomware Encryption Notice",
+      "severity": "critical",
+      "indicator": "your files have been encrypted",
+      "mitre": "T1486"
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "threat": "Bitcoin Ransom Demand",
+      "severity": "critical",
+      "indicator": "btc bitcoin) to: bitcoin address: bciaxy2kgdygjrsqtzq2noyrf2433p83kkfjhxowlh after pay",
+      "mitre": "T1486"
+    }
+  ],
+  "recommendations": [
+    "CRITICAL: Malware activity detected. Immediately isolate the system and perform full antivirus scan."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 5,
+    "unique_action_types": 5,
+    "action_breakdown": {
+      "normal_browsing": 1,
+      "terminal_open": 1,
+      "file_download": 1,
+      "data_exfiltration": 1,
+      "exploit_launched": 1
+    },
+    "sequences_detected": 1,
+    "sequences": [
+      {
+        "name": "Malware Deployment Sequence",
+        "severity": "high",
+        "confidence": 0.6547,
+        "time_span": "7.0s",
+        "steps_matched": 4,
+        "mitre": [
+          "T1204",
+          "T1059"
+        ]
+      }
+    ],
+    "behavioral_threat_score": 0.4640284853134155
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 0.9948,
+    "fused_confidence": 0.6512,
+    "modality_contributions": {
+      "ocr": 0.4519,
+      "visual": 0.3834,
+      "behavioral": 0.1913
+    },
+    "modality_agreement": 0.4967,
+    "attack_sequences_detected": 1,
+    "visual_threats_detected": 2,
+    "text_threats_detected": 2,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 99%) across 4 frames. 2 frames flagged as suspicious. Contributing signals: text patterns (45%), visual analysis (38%), behavioral patterns (19%). Temporal analysis detected 1 attack sequence(s), indicating coordinated malicious activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.15,
+      "novelty_features": true
+    }
+  }
+}

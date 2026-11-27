@@ -1,0 +1,13 @@
+{
+  "video": "sample04.mp4",
+  "duration_s": 12.821,
+  "annotations": [],
+  "safe_segments": [
+    {
+      "start": 0,
+      "end": 12.81
+    }
+  ],
+  "threat_types_present": [],
+  "total_segments": 1
+}

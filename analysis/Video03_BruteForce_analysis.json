@@ -1,0 +1,1220 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T15:50:52.222353",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\148f5c0b_Video03_BruteForce.mp4",
+    "video_duration": "23.3s",
+    "video_resolution": "1920x1080",
+    "processing_time": "28.8s",
+    "frames_analyzed": 11
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 92,
+    "video_summary": "This video contains multiple concerning indicators. The observed patterns suggest possible malicious or unauthorized activity. A thorough review by security personnel is recommended.\n\nAnalyzed 11 frames, found potential indicators in 4.",
+    "unique_threats": 1,
+    "total_occurrences": 20,
+    "detected_applications": [
+      "Gmail"
+    ],
+    "threat_breakdown": {
+      "data_theft": 1
+    },
+    "severity_breakdown": {
+      "high": 1
+    },
+    "safe_frames": 7,
+    "threat_frames": 4
+  },
+  "unique_threats": [
+    {
+      "type": "failed_login_attempt",
+      "name": "Failed Login Attempt",
+      "category": "data_theft",
+      "severity": "high",
+      "description": "Failed authentication attempt detected",
+      "mitre_technique": "T1110",
+      "occurrences": 4,
+      "first_seen": 13.13314517669532,
+      "last_seen": 21.29969484240688,
+      "timestamp_range": "0:13-0:21"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333285577841452,
+      "timestamp_formatted": "00:00",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "email or phone",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udd12 Sensitive context at 00:00. User viewing Gmail. Activity appears normal.",
+      "evidence_markers": [
+        "Pattern: email or phone",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.1601,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.1485,
+          "phishing_page": 0.1428,
+          "code_editor": 0.1179,
+          "dark_web": 0.1155,
+          "hacking_os_desktop": 0.1087
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.95,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2139,
+        "fused_confidence": 0.72,
+        "risk_level": "low",
+        "ocr_score": 0.0454,
+        "visual_score": 0.0,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Behavioral patterns: target_entered, social_media_access, normal_browsing",
+          "DS evidence: Bel=0.16, Pl=0.18, uncertainty=0.02, conflict=0.34"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.0333042024832855,
+      "timestamp_formatted": "00:02",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "email or phone",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u2705 Activity appears normal at 00:02. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [
+        "Pattern: email or phone",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.8333,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.5333,
+          "browser": 0.1265,
+          "dark_web": 0.0377,
+          "login_page": 0.0244,
+          "hacking_os_desktop": 0.0183
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2256,
+        "fused_confidence": 0.9771,
+        "risk_level": "low",
+        "ocr_score": 0.0454,
+        "visual_score": 0.5833,
+        "behavioral_score": 0.065,
+        "modality_agreement": 0.3268,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: phishing_page",
+          "DS evidence: Bel=0.08, Pl=0.09, uncertainty=0.02, conflict=0.36"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.366575453677173,
+      "timestamp_formatted": "00:06",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "email or phone",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udd12 Sensitive context at 00:06. User viewing Gmail. Activity appears normal.",
+      "evidence_markers": [
+        "Pattern: email or phone",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.6418,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.3418,
+          "browser": 0.166,
+          "dark_web": 0.1162,
+          "hacking_os_desktop": 0.1112,
+          "login_page": 0.0188
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.4101,
+        "fused_confidence": 0.9137,
+        "risk_level": "medium",
+        "ocr_score": 0.0454,
+        "visual_score": 0.4493,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.3314,
+        "confirmation_bonus": 0.0999,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, social_media_access, normal_browsing",
+          "Cross-modal confirmation boost: +10%",
+          "DS evidence: Bel=0.16, Pl=0.20, uncertainty=0.03, conflict=0.33"
+        ]
+      }
+    },
+    {
+      "timestamp": 6.866568290353391,
+      "timestamp_formatted": "00:06",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "email or phone",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udd12 Sensitive context at 00:06. User viewing Gmail. Activity appears normal.",
+      "evidence_markers": [
+        "Pattern: email or phone",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.6263,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.341,
+          "browser": 0.1984,
+          "dark_web": 0.1269,
+          "hacking_os_desktop": 0.0473,
+          "login_page": 0.0153
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.3562,
+        "fused_confidence": 0.9082,
+        "risk_level": "low",
+        "ocr_score": 0.0454,
+        "visual_score": 0.4384,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.3278,
+        "confirmation_bonus": 0.0996,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, social_media_access, normal_browsing",
+          "Cross-modal confirmation boost: +10%",
+          "DS evidence: Bel=0.16, Pl=0.20, uncertainty=0.04, conflict=0.33"
+        ]
+      }
+    },
+    {
+      "timestamp": 8.366546800382045,
+      "timestamp_formatted": "00:08",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter password show password forgot password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "password_recovery_link",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Password reset link visible (normal UI element)",
+          "matched_text": "forgot password",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udd12 Sensitive context at 00:08. User viewing Gmail. Activity appears normal.",
+      "evidence_markers": [
+        "Pattern: enter password show password forgot password",
+        "Pattern: forgot password",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.7293,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.4293,
+          "login_page": 0.1677,
+          "browser": 0.0566,
+          "dark_web": 0.0537,
+          "hacking_os_desktop": 0.0358
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.3677,
+        "fused_confidence": 0.9079,
+        "risk_level": "low",
+        "ocr_score": 0.05,
+        "visual_score": 0.5105,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.3148,
+        "confirmation_bonus": 0.0986,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, social_media_access, normal_browsing",
+          "Cross-modal confirmation boost: +10%",
+          "DS evidence: Bel=0.16, Pl=0.20, uncertainty=0.04, conflict=0.30"
+        ]
+      }
+    },
+    {
+      "timestamp": 13.13314517669532,
+      "timestamp_formatted": "00:13",
+      "content_type": "email (Gmail)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "failed_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Failed authentication attempt detected",
+          "matched_text": "wrong password",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter your password davidjaison dev@gmail.com wrong password. try again or click \"forgot password?\" for more options. show password forgot password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "password_recovery_link",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Password reset link visible (normal UI element)",
+          "matched_text": "forgot password",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 POTENTIAL BRUTE FORCE at 00:13. Multiple failed authentication attempts detected. Pattern: 'wrong password'. This behavior may indicate an account compromise attempt. Recommend verifying account owner activity.",
+      "evidence_markers": [
+        "Pattern: wrong password",
+        "MITRE: T1110",
+        "Pattern: enter your password davidjaison dev@gmail.com wron",
+        "Pattern: forgot password",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.9733,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.6733,
+          "login_page": 0.0997,
+          "dark_web": 0.0175,
+          "hacking_os_desktop": 0.0158,
+          "browser": 0.0098
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "wrong"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.9201,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.6494,
+        "visual_score": 0.6813,
+        "behavioral_score": 0.56,
+        "modality_agreement": 0.9191,
+        "confirmation_bonus": 0.2159,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: failed_login_attempt, login_page_visible, password_recovery_link",
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, failed_authentication, social_media_access",
+          "Cross-modal confirmation boost: +22%",
+          "DS evidence: Bel=0.78, Pl=0.79, uncertainty=0.00, conflict=0.37"
+        ]
+      }
+    },
+    {
+      "timestamp": 16.033103629417383,
+      "timestamp_formatted": "00:16",
+      "content_type": "email (Gmail)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "failed_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Failed authentication attempt detected",
+          "matched_text": "wrong password",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter your password davidjaison dev@gmail.com i wrong password. try again or click \"forgot password?\" for more options: show password forgot password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "password_recovery_link",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Password reset link visible (normal UI element)",
+          "matched_text": "forgot password",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 POTENTIAL BRUTE FORCE at 00:16. Multiple failed authentication attempts detected. Pattern: 'wrong password'. This behavior may indicate an account compromise attempt. Recommend verifying account owner activity.",
+      "evidence_markers": [
+        "Pattern: wrong password",
+        "MITRE: T1110",
+        "Pattern: enter your password davidjaison dev@gmail.com i wr",
+        "Pattern: forgot password",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.8454,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.5454,
+          "login_page": 0.1742,
+          "dark_web": 0.0089,
+          "hacking_os_desktop": 0.0066,
+          "browser": 0.0042
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "wrong"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.8666,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.6494,
+        "visual_score": 0.5918,
+        "behavioral_score": 0.56,
+        "modality_agreement": 0.9404,
+        "confirmation_bonus": 0.2183,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: failed_login_attempt, login_page_visible, password_recovery_link",
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, failed_authentication, social_media_access",
+          "Cross-modal confirmation boost: +22%",
+          "DS evidence: Bel=0.70, Pl=0.71, uncertainty=0.02, conflict=0.34"
+        ]
+      }
+    },
+    {
+      "timestamp": 17.299752148997136,
+      "timestamp_formatted": "00:17",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter your password davidjaison dev@gmail.com show password forgot password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "password_recovery_link",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Password reset link visible (normal UI element)",
+          "matched_text": "forgot password",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udd12 Sensitive context at 00:17. User viewing Gmail. Activity appears normal.",
+      "evidence_markers": [
+        "Pattern: enter your password davidjaison dev@gmail.com show",
+        "Pattern: forgot password",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.6284,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.3284,
+          "dark_web": 0.1182,
+          "login_page": 0.1146,
+          "browser": 0.0845,
+          "hacking_os_desktop": 0.0684
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.3362,
+        "fused_confidence": 0.8756,
+        "risk_level": "low",
+        "ocr_score": 0.05,
+        "visual_score": 0.4399,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.3283,
+        "confirmation_bonus": 0.0996,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, social_media_access, normal_browsing",
+          "Cross-modal confirmation boost: +10%",
+          "DS evidence: Bel=0.13, Pl=0.18, uncertainty=0.05, conflict=0.27"
+        ]
+      }
+    },
+    {
+      "timestamp": 19.299723495702008,
+      "timestamp_formatted": "00:19",
+      "content_type": "application",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "failed_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Failed authentication attempt detected",
+          "matched_text": "wrong password",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter your password wrong password. try again or click \"forgot password?\" for more options: show password forgot password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "password_recovery_link",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Password reset link visible (normal UI element)",
+          "matched_text": "forgot password",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 POTENTIAL BRUTE FORCE at 00:19. Multiple failed authentication attempts detected. Pattern: 'wrong password'. This behavior may indicate an account compromise attempt. Recommend verifying account owner activity.",
+      "evidence_markers": [
+        "Pattern: wrong password",
+        "MITRE: T1110",
+        "Pattern: enter your password wrong password. try again or c",
+        "Pattern: forgot password",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.8633,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.5633,
+          "login_page": 0.2527,
+          "hacking_os_desktop": 0.0293,
+          "dark_web": 0.0198,
+          "browser": 0.0049
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "wrong"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.8727,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.6494,
+        "visual_score": 0.6043,
+        "behavioral_score": 0.56,
+        "modality_agreement": 0.9404,
+        "confirmation_bonus": 0.2183,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: failed_login_attempt, login_page_visible, password_recovery_link",
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: failed_authentication, social_media_access, normal_browsing",
+          "Cross-modal confirmation boost: +22%",
+          "DS evidence: Bel=0.71, Pl=0.72, uncertainty=0.01, conflict=0.34"
+        ]
+      }
+    },
+    {
+      "timestamp": 21.29969484240688,
+      "timestamp_formatted": "00:21",
+      "content_type": "email (Gmail)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "failed_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Failed authentication attempt detected",
+          "matched_text": "wrong password",
+          "confidence": 0.85,
+          "mitre_technique": "T1110"
+        },
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "enter your password wrong password. try again or click \"forgot password?\" for more options: show password forgot password",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "password_recovery_link",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Password reset link visible (normal UI element)",
+          "matched_text": "forgot password",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\ud83d\udea8 POTENTIAL BRUTE FORCE at 00:21. Multiple failed authentication attempts detected. Pattern: 'wrong password'. This behavior may indicate an account compromise attempt. Recommend verifying account owner activity.",
+      "evidence_markers": [
+        "Pattern: wrong password",
+        "MITRE: T1110",
+        "Pattern: enter your password wrong password. try again or c",
+        "Pattern: forgot password",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 0.9417,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.6417,
+          "login_page": 0.2027,
+          "dark_web": 0.0189,
+          "hacking_os_desktop": 0.0167,
+          "ransomware_screen": 0.0062
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "failed_authentication",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "wrong"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.905,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.6494,
+        "visual_score": 0.6592,
+        "behavioral_score": 0.56,
+        "modality_agreement": 0.9339,
+        "confirmation_bonus": 0.2176,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: failed_login_attempt, login_page_visible, password_recovery_link",
+          "Visual analysis: phishing_page",
+          "Behavioral patterns: target_entered, failed_authentication, social_media_access",
+          "Cross-modal confirmation boost: +22%",
+          "DS evidence: Bel=0.76, Pl=0.77, uncertainty=0.01, conflict=0.36"
+        ]
+      }
+    },
+    {
+      "timestamp": 21.799687679083096,
+      "timestamp_formatted": "00:21",
+      "content_type": "email (Gmail)",
+      "is_safe": true,
+      "threats": [
+        {
+          "type": "2fa/mfa_verification_trigger",
+          "category": "data_theft",
+          "severity": "medium",
+          "description": "Two-factor authentication triggered - may indicate suspicious access",
+          "matched_text": "verify it's you",
+          "confidence": 0.75,
+          "mitre_technique": "T1111"
+        },
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "sign in check your oppo reno8 5g davidjaison.dev@gmail.com google",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": ""
+        },
+        {
+          "type": "private_browsing_mode",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Private browsing mode active - legitimate privacy feature",
+          "matched_text": "incognito",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        },
+        {
+          "type": "email_service_accessed",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Email service accessed - normal activity",
+          "matched_text": "gmail",
+          "confidence": 0.7,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f POTENTIAL ACCOUNT TAKEOVER ATTEMPT at 00:21. Suspicious authentication patterns observed. Indicators: verify it's you. 2FA/verification triggered - may indicate unauthorized access attempt. Recommend reviewing login history.",
+      "evidence_markers": [
+        "Pattern: verify it's you",
+        "MITRE: T1111",
+        "Pattern: sign in check your oppo reno8 5g davidjaison.dev@g",
+        "Pattern: incognito",
+        "Pattern: gmail"
+      ],
+      "visual_classification": {
+        "scene_type": "browser",
+        "threat_level": "safe",
+        "confidence": 0.4845,
+        "description": "Normal web browsing",
+        "top_scores": {
+          "browser": 0.2801,
+          "phishing_page": 0.1779,
+          "hacking_os_desktop": 0.1529,
+          "dark_web": 0.096,
+          "ransomware_screen": 0.0257
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "target_entered",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "@gmail.com"
+        },
+        {
+          "action_type": "social_media_access",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "whatsapp"
+        },
+        {
+          "action_type": "normal_browsing",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.4558,
+        "fused_confidence": 0.9545,
+        "risk_level": "medium",
+        "ocr_score": 0.3854,
+        "visual_score": 0.0,
+        "behavioral_score": 0.455,
+        "modality_agreement": 0.9304,
+        "confirmation_bonus": 0.1448,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: 2fa/mfa_verification_trigger, login_page_for_service, private_browsing_mode",
+          "Behavioral patterns: target_entered, social_media_access, normal_browsing",
+          "Cross-modal confirmation boost: +14%",
+          "DS evidence: Bel=0.24, Pl=0.24, uncertainty=0.00, conflict=0.42"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "HIGH: Data exfiltration indicators found. Audit sensitive data access and review outbound traffic."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 35,
+    "unique_action_types": 4,
+    "action_breakdown": {
+      "target_entered": 9,
+      "social_media_access": 11,
+      "normal_browsing": 11,
+      "failed_authentication": 4
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.4107917363643646
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 0.8058,
+    "fused_confidence": 0.9325,
+    "modality_contributions": {
+      "ocr": 0.2968,
+      "visual": 0.4507,
+      "behavioral": 0.4577
+    },
+    "modality_agreement": 0.5721,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 9,
+    "text_threats_detected": 5,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 81%) across 11 frames. 11 frames flagged as suspicious. Contributing signals: text patterns (30%), visual analysis (45%), behavioral patterns (46%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}

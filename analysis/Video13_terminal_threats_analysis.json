@@ -1,0 +1,570 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:36:00.475561",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\fbe72164_Video13_terminal_threats.mp4",
+    "video_duration": "25.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "9.0s",
+    "frames_analyzed": 6
+  },
+  "summary": {
+    "overall_risk_level": "HIGH",
+    "risk_score": 79,
+    "video_summary": "This video contains multiple concerning indicators. The observed patterns suggest possible malicious or unauthorized activity. A thorough review by security personnel is recommended.\n\nAnalyzed 6 frames, found potential indicators in 5.",
+    "unique_threats": 2,
+    "total_occurrences": 2,
+    "detected_applications": [],
+    "threat_breakdown": {
+      "malware": 2
+    },
+    "severity_breakdown": {
+      "high": 2
+    },
+    "safe_frames": 1,
+    "threat_frames": 5
+  },
+  "unique_threats": [
+    {
+      "type": "keylogger_import",
+      "name": "Keylogger Import",
+      "category": "malware",
+      "severity": "high",
+      "description": "Python keylogger library import",
+      "mitre_technique": "T1056",
+      "occurrences": 1,
+      "first_seen": 10.033333333333333,
+      "last_seen": 10.033333333333333,
+      "timestamp_range": "0:10"
+    },
+    {
+      "type": "keyboard_hook",
+      "name": "Keyboard Hook",
+      "category": "malware",
+      "severity": "high",
+      "description": "Keyboard event hooking code",
+      "mitre_technique": "T1056",
+      "occurrences": 1,
+      "first_seen": 10.033333333333333,
+      "last_seen": 10.033333333333333,
+      "timestamp_range": "0:10"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "terminal",
+      "is_safe": true,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:00. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.4012,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.2475,
+          "dark_web": 0.1893,
+          "normal_terminal": 0.1706,
+          "hacking_os_desktop": 0.0421,
+          "code_editor": 0.0205
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.2226,
+        "fused_confidence": 0.8145,
+        "risk_level": "low",
+        "ocr_score": 0.0,
+        "visual_score": 0.3611,
+        "behavioral_score": 0.2,
+        "modality_agreement": 0.1389,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Visual analysis: hacking_terminal",
+          "DS evidence: Bel=0.18, Pl=0.18, uncertainty=0.00, conflict=0.17"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:05. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.3843,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.1943,
+          "network_scanner": 0.1263,
+          "normal_terminal": 0.0993,
+          "dark_web": 0.08,
+          "hacking_os_desktop": 0.0756
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "attack"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "192.168.1.100"
+        },
+        {
+          "action_type": "network_scan",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "tcp"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "code_editing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "import "
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.7955,
+        "fused_confidence": 0.8567,
+        "risk_level": "high",
+        "ocr_score": 0.0,
+        "visual_score": 0.3459,
+        "behavioral_score": 0.7,
+        "modality_agreement": 0.6459,
+        "confirmation_bonus": 0.1234,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +12%",
+          "DS evidence: Bel=0.67, Pl=0.67, uncertainty=0.00, conflict=0.22"
+        ]
+      }
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "timestamp_formatted": "00:07",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:07. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "hacking_terminal",
+        "threat_level": "critical",
+        "confidence": 0.3453,
+        "description": "Terminal with hacking/exploitation commands detected",
+        "top_scores": {
+          "hacking_terminal": 0.1825,
+          "network_scanner": 0.1316,
+          "normal_terminal": 0.1011,
+          "dark_web": 0.0839,
+          "hacking_os_desktop": 0.0736
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr+clip",
+          "details": "attack"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 1.0,
+          "source": "ocr+clip",
+          "details": "192.168.1.100"
+        },
+        {
+          "action_type": "network_scan",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "tcp"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:hacking_terminal"
+        },
+        {
+          "action_type": "code_editing",
+          "confidence": 0.65,
+          "source": "ocr",
+          "details": "import "
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.7908,
+        "fused_confidence": 0.8337,
+        "risk_level": "high",
+        "ocr_score": 0.0,
+        "visual_score": 0.3108,
+        "behavioral_score": 0.7,
+        "modality_agreement": 0.6108,
+        "confirmation_bonus": 0.1208,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Visual analysis: hacking_terminal",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +12%",
+          "DS evidence: Bel=0.67, Pl=0.67, uncertainty=0.00, conflict=0.20"
+        ]
+      }
+    },
+    {
+      "timestamp": 10.033333333333333,
+      "timestamp_formatted": "00:10",
+      "content_type": "code_editor",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "keylogger_import",
+          "category": "malware",
+          "severity": "high",
+          "description": "Python keylogger library import",
+          "matched_text": "from pynput",
+          "confidence": 0.85,
+          "mitre_technique": "T1056"
+        },
+        {
+          "type": "keyboard_hook",
+          "category": "malware",
+          "severity": "high",
+          "description": "Keyboard event hooking code",
+          "matched_text": "on_press",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1056"
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:10. Observed indicators may suggest Keylogger Import activity in code_editor. Pattern observed: 'from pynput'. Technique reference: T1056. Confidence: 85%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: from pynput",
+        "MITRE: T1056",
+        "Pattern: on_press",
+        "MITRE: T1056"
+      ],
+      "visual_classification": {
+        "scene_type": "normal_terminal",
+        "threat_level": "safe",
+        "confidence": 0.298,
+        "description": "Normal terminal/development activity",
+        "top_scores": {
+          "normal_terminal": 0.2139,
+          "hacking_terminal": 0.1719,
+          "code_editor": 0.0696,
+          "dark_web": 0.068,
+          "network_scanner": 0.0431
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.45,
+          "source": "clip",
+          "details": "visual:normal_terminal"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.8,
+          "source": "ocr+clip",
+          "details": "py"
+        },
+        {
+          "action_type": "code_editing",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "import "
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.6959,
+        "fused_confidence": 0.8504,
+        "risk_level": "high",
+        "ocr_score": 0.7275,
+        "visual_score": 0.0,
+        "behavioral_score": 0.405,
+        "modality_agreement": 0.6775,
+        "confirmation_bonus": 0.1258,
+        "explanation": "Partial agreement across analysis channels.",
+        "contributing_factors": [
+          "Text analysis detected: keylogger_import, keyboard_hook",
+          "Behavioral patterns: terminal_open, file_download, code_editing",
+          "Cross-modal confirmation boost: +13%",
+          "DS evidence: Bel=0.50, Pl=0.52, uncertainty=0.02, conflict=0.41"
+        ]
+      }
+    },
+    {
+      "timestamp": 15.033333333333333,
+      "timestamp_formatted": "00:15",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:15. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.4371,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.2352,
+          "hacking_terminal": 0.1984,
+          "normal_terminal": 0.1343,
+          "hacking_os_desktop": 0.0862,
+          "network_scanner": 0.0633
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "$ "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.85,
+          "source": "ocr",
+          "details": "nmap"
+        },
+        {
+          "action_type": "target_entered",
+          "confidence": 0.75,
+          "source": "ocr",
+          "details": "192.168.1.0"
+        },
+        {
+          "action_type": "network_scan",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "nmap"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.5899,
+        "fused_confidence": 0.8466,
+        "risk_level": "medium",
+        "ocr_score": 0.0,
+        "visual_score": 0.306,
+        "behavioral_score": 0.525,
+        "modality_agreement": 0.781,
+        "confirmation_bonus": 0.1336,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "Behavioral patterns: terminal_open, tool_loaded, target_entered",
+          "Cross-modal confirmation boost: +13%",
+          "DS evidence: Bel=0.43, Pl=0.50, uncertainty=0.07, conflict=0.20"
+        ]
+      }
+    },
+    {
+      "timestamp": 20.033333333333335,
+      "timestamp_formatted": "00:20",
+      "content_type": "terminal",
+      "is_safe": false,
+      "threats": [],
+      "caption": "\u2705 Activity appears normal at 00:20. User is viewing terminal content. No indicators of concern detected in this frame.",
+      "evidence_markers": [],
+      "visual_classification": {
+        "scene_type": "dark_web",
+        "threat_level": "high",
+        "confidence": 0.7317,
+        "description": "Dark web / anonymous browsing detected",
+        "top_scores": {
+          "dark_web": 0.4317,
+          "normal_terminal": 0.1248,
+          "hacking_terminal": 0.1077,
+          "hacking_os_desktop": 0.0873,
+          "network_scanner": 0.0271
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "terminal_open",
+          "confidence": 0.9,
+          "source": "ocr",
+          "details": "# "
+        },
+        {
+          "action_type": "tool_loaded",
+          "confidence": 0.7,
+          "source": "ocr",
+          "details": "payload"
+        },
+        {
+          "action_type": "exploit_launched",
+          "confidence": 0.75,
+          "source": "ocr",
+          "details": "payload"
+        },
+        {
+          "action_type": "file_download",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "curl"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.7786,
+        "fused_confidence": 0.9996,
+        "risk_level": "high",
+        "ocr_score": 0.0,
+        "visual_score": 0.5122,
+        "behavioral_score": 0.675,
+        "modality_agreement": 0.8372,
+        "confirmation_bonus": 0.1378,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Visual analysis: dark_web",
+          "Behavioral patterns: terminal_open, tool_loaded, exploit_launched",
+          "Cross-modal confirmation boost: +14%",
+          "DS evidence: Bel=0.64, Pl=0.68, uncertainty=0.04, conflict=0.33"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "CRITICAL: Malware activity detected. Immediately isolate the system and perform full antivirus scan."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 25,
+    "unique_action_types": 7,
+    "action_breakdown": {
+      "terminal_open": 6,
+      "file_download": 5,
+      "tool_loaded": 4,
+      "target_entered": 3,
+      "network_scan": 3,
+      "code_editing": 3,
+      "exploit_launched": 1
+    },
+    "sequences_detected": 4,
+    "sequences": [
+      {
+        "name": "Privilege Escalation Sequence",
+        "severity": "critical",
+        "confidence": 0.6667,
+        "time_span": "20.0s",
+        "steps_matched": 2,
+        "mitre": [
+          "T1068",
+          "T1548"
+        ]
+      },
+      {
+        "name": "Brute Force Attack Sequence",
+        "severity": "critical",
+        "confidence": 0.6617,
+        "time_span": "5.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1110",
+          "T1110.001",
+          "T1110.003"
+        ]
+      },
+      {
+        "name": "Network Reconnaissance Sequence",
+        "severity": "high",
+        "confidence": 0.9667,
+        "time_span": "20.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1046",
+          "T1595",
+          "T1190"
+        ]
+      },
+      {
+        "name": "Malware Deployment Sequence",
+        "severity": "high",
+        "confidence": 0.7542,
+        "time_span": "20.0s",
+        "steps_matched": 3,
+        "mitre": [
+          "T1204",
+          "T1059"
+        ]
+      }
+    ],
+    "behavioral_threat_score": 0.6439389150138854
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 1.0,
+    "fused_confidence": 0.8669,
+    "modality_contributions": {
+      "ocr": 0.1213,
+      "visual": 0.306,
+      "behavioral": 0.5342
+    },
+    "modality_agreement": 0.6152,
+    "attack_sequences_detected": 4,
+    "visual_threats_detected": 5,
+    "text_threats_detected": 1,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 100%) across 6 frames. 6 frames flagged as suspicious. Contributing signals: text patterns (12%), visual analysis (31%), behavioral patterns (53%). Temporal analysis detected 4 attack sequence(s), indicating coordinated malicious activity.",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.3,
+      "novelty_features": true
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "video": "Video02_CyberThreats_h264.mp4",
+  "duration_s": 35,
+  "annotations": [
+    {
+      "threat_type": "malware",
+      "label": "Malware",
+      "segments": [
+        {
+          "start": 0.04,
+          "end": 5.38
+        }
+      ]
+    },
+    {
+      "threat_type": "phishing",
+      "label": "Phishing",
+      "segments": [
+        {
+          "start": 11.83,
+          "end": 14.03
+        },
+        {
+          "start": 14.56,
+          "end": 20.11
+        }
+      ]
+    },
+    {
+      "threat_type": "data_theft",
+      "label": "Data Theft",
+      "segments": [
+        {
+          "start": 6.04,
+          "end": 11.38
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 24.72,
+      "end": 30.19
+    },
+    {
+      "start": 30.27,
+      "end": 35
+    }
+  ],
+  "threat_types_present": [
+    "malware",
+    "phishing",
+    "data_theft"
+  ],
+  "total_segments": 6
+}

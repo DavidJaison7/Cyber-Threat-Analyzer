@@ -1,0 +1,30 @@
+{
+  "video": "Video06_synth_insider_threat.mp4",
+  "duration_s": 15,
+  "annotations": [
+    {
+      "threat_type": "insider_threat",
+      "label": "Insider Threat",
+      "segments": [
+        {
+          "start": 3.32,
+          "end": 12.2
+        },
+        {
+          "start": 12.26,
+          "end": 15
+        }
+      ]
+    }
+  ],
+  "safe_segments": [
+    {
+      "start": 0.02,
+      "end": 3.43
+    }
+  ],
+  "threat_types_present": [
+    "insider_threat"
+  ],
+  "total_segments": 3
+}

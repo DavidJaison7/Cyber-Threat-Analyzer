@@ -1,0 +1,41 @@
+# Cyber Threat Analyzer V4 - Requirements
+# =========================================
+# Multi-Modal Architecture: OCR + CLIP + Behavioral + Fusion
+
+# Core dependencies
+numpy>=1.21.0
+opencv-python>=4.5.0
+Pillow>=8.0.0
+
+# OCR
+easyocr>=1.6.0
+
+# Image similarity
+scikit-image>=0.18.0
+
+# V4: CLIP Visual Classification
+torch>=1.9.0
+transformers>=4.20.0
+
+# Video processing
+moviepy>=1.0.0
+
+# Data handling
+pandas>=1.3.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Utilities
+tqdm>=4.62.0
+python-dateutil>=2.8.0
+
+# Web scraping (for threat intelligence updates)
+requests>=2.26.0
+
+# Web App
+flask>=2.0.0
+
+# Testing
+pytest>=6.0.0

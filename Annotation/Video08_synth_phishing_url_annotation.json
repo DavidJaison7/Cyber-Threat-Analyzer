@@ -1,0 +1,36 @@
+{
+  "video": "Video08_synth_phishing_url.mp4",
+  "duration_s": 15,
+  "annotations": [
+    {
+      "threat_type": "phishing",
+      "label": "Phishing",
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "threat_type": "data_theft",
+      "label": "Data Theft",
+      "segments": [
+        {
+          "start": 0,
+          "end": 6.73
+        },
+        {
+          "start": 6.82,
+          "end": 15
+        }
+      ]
+    }
+  ],
+  "safe_segments": [],
+  "threat_types_present": [
+    "phishing",
+    "data_theft"
+  ],
+  "total_segments": 3
+}

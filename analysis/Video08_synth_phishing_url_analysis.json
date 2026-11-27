@@ -1,0 +1,465 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-09T16:24:39.579640",
+    "analyzer_version": "4.0.0",
+    "architecture": "multi-modal",
+    "active_modalities": [
+      "OCR",
+      "CLIP",
+      "Behavioral",
+      "Fusion"
+    ],
+    "video_file": "C:\\Users\\David jason\\.gemini\\antigravity\\scratch\\cyber_threat_analyzer_v4\\uploads\\784df70d_Video08_synth_phishing_url.mp4",
+    "video_duration": "15.0s",
+    "video_resolution": "1280x720",
+    "processing_time": "6.0s",
+    "frames_analyzed": 4
+  },
+  "summary": {
+    "overall_risk_level": "CRITICAL",
+    "risk_score": 93,
+    "video_summary": "This video contains multiple concerning indicators. The observed patterns suggest possible malicious or unauthorized activity. A thorough review by security personnel is recommended.\n\nAnalyzed 4 frames, found potential indicators in 4.",
+    "unique_threats": 3,
+    "total_occurrences": 16,
+    "detected_applications": [
+      "PayPal"
+    ],
+    "threat_breakdown": {
+      "data_theft": 1,
+      "phishing": 2
+    },
+    "severity_breakdown": {
+      "high": 3
+    },
+    "safe_frames": 0,
+    "threat_frames": 4
+  },
+  "unique_threats": [
+    {
+      "type": "banking/financial_login_attempt",
+      "name": "Banking/Financial Login Attempt",
+      "category": "data_theft",
+      "severity": "high",
+      "description": "Financial account access - verify legitimacy",
+      "mitre_technique": "T1078",
+      "occurrences": 8,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 7.033333333333333,
+      "timestamp_range": "0:00-0:07"
+    },
+    {
+      "type": "typosquatting_domain",
+      "name": "Typosquatting Domain",
+      "category": "phishing",
+      "severity": "high",
+      "description": "Typosquatting domain detected",
+      "mitre_technique": "T1566",
+      "occurrences": 2,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 2.033333333333333,
+      "timestamp_range": "0:00-0:02"
+    },
+    {
+      "type": "suspicious_tld",
+      "name": "Suspicious TLD",
+      "category": "phishing",
+      "severity": "high",
+      "description": "Suspicious top-level domain",
+      "mitre_technique": "T1566",
+      "occurrences": 2,
+      "first_seen": 0.03333333333333333,
+      "last_seen": 2.033333333333333,
+      "timestamp_range": "0:00-0:02"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": 0.03333333333333333,
+      "timestamp_formatted": "00:00",
+      "content_type": "website",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal in to your account https:/ www_ poypal com/signin",
+          "confidence": 0.8999999999999999,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal login",
+          "confidence": 0.85,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "typosquatting_domain",
+          "category": "phishing",
+          "severity": "high",
+          "description": "Typosquatting domain detected",
+          "matched_text": "paypol",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "suspicious_tld",
+          "category": "phishing",
+          "severity": "high",
+          "description": "Suspicious top-level domain",
+          "matched_text": ".tk",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login google",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:00. Observed indicators may suggest Banking/Financial Login Attempt activity in website. Pattern observed: 'paypal in to your account https:/ www_ poypal com/'. Technique reference: T1078. Confidence: 89%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: paypal in to your account https:/ www_ poypal com/",
+        "MITRE: T1078",
+        "Pattern: paypal login",
+        "MITRE: T1078",
+        "Pattern: paypol",
+        "MITRE: T1566",
+        "Pattern: .tk",
+        "MITRE: T1566",
+        "Pattern: login google"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.6288,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.3288,
+          "browser": 0.1759,
+          "phishing_page": 0.1681,
+          "hacking_os_desktop": 0.0384,
+          "code_editor": 0.0102
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.776,
+        "fused_confidence": 0.8763,
+        "risk_level": "high",
+        "ocr_score": 0.847,
+        "visual_score": 0.1258,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: banking/financial_login_attempt, banking/financial_login_attempt, typosquatting_domain",
+          "DS evidence: Bel=0.24, Pl=0.27, uncertainty=0.03, conflict=0.49"
+        ]
+      }
+    },
+    {
+      "timestamp": 2.033333333333333,
+      "timestamp_formatted": "00:02",
+      "content_type": "website",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal in to your account https:/ www_ paypal com/signin",
+          "confidence": 0.8999999999999999,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal login",
+          "confidence": 0.85,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "typosquatting_domain",
+          "category": "phishing",
+          "severity": "high",
+          "description": "Typosquatting domain detected",
+          "matched_text": "paypol",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "suspicious_tld",
+          "category": "phishing",
+          "severity": "high",
+          "description": "Suspicious top-level domain",
+          "matched_text": ".tk",
+          "confidence": 0.7999999999999999,
+          "mitre_technique": "T1566"
+        },
+        {
+          "type": "login_page_for_service",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page for known service - normal activity",
+          "matched_text": "login google",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:02. Observed indicators may suggest Banking/Financial Login Attempt activity in website. Pattern observed: 'paypal in to your account https:/ www_ paypal com/'. Technique reference: T1078. Confidence: 89%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: paypal in to your account https:/ www_ paypal com/",
+        "MITRE: T1078",
+        "Pattern: paypal login",
+        "MITRE: T1078",
+        "Pattern: paypol",
+        "MITRE: T1566",
+        "Pattern: .tk",
+        "MITRE: T1566",
+        "Pattern: login google"
+      ],
+      "visual_classification": {
+        "scene_type": "login_page",
+        "threat_level": "low",
+        "confidence": 0.6352,
+        "description": "Standard login page (appears legitimate)",
+        "top_scores": {
+          "login_page": 0.3352,
+          "browser": 0.1929,
+          "phishing_page": 0.1531,
+          "hacking_os_desktop": 0.0326,
+          "dark_web": 0.0071
+        }
+      },
+      "behavioral_actions": [
+        {
+          "action_type": "normal_browsing",
+          "confidence": 0.8,
+          "source": "ocr",
+          "details": "google"
+        }
+      ],
+      "fused_assessment": {
+        "fused_threat_score": 0.7758,
+        "fused_confidence": 0.8784,
+        "risk_level": "high",
+        "ocr_score": 0.847,
+        "visual_score": 0.127,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.0,
+        "confirmation_bonus": 0.0,
+        "explanation": "Analysis channels show mixed signals.",
+        "contributing_factors": [
+          "Text analysis detected: banking/financial_login_attempt, banking/financial_login_attempt, typosquatting_domain",
+          "DS evidence: Bel=0.24, Pl=0.27, uncertainty=0.03, conflict=0.49"
+        ]
+      }
+    },
+    {
+      "timestamp": 5.033333333333333,
+      "timestamp_formatted": "00:05",
+      "content_type": "banking (PayPal)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal not secure http:/ / paypa secure_ tk/login",
+          "confidence": 0.8999999999999999,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal log in to your paypal account email phone number password",
+          "confidence": 0.8999999999999999,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "log in to your",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:05. Observed indicators may suggest Banking/Financial Login Attempt activity in banking (PayPal). Pattern observed: 'paypal not secure http:/ / paypa secure_ tk/login'. Technique reference: T1078. Confidence: 89%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: paypal not secure http:/ / paypa secure_ tk/login",
+        "MITRE: T1078",
+        "Pattern: paypal log in to your paypal account email phone n",
+        "MITRE: T1078",
+        "Pattern: log in to your"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 1.0,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.7746,
+          "login_page": 0.0796,
+          "ransomware_screen": 0.0123,
+          "dark_web": 0.0016,
+          "network_scanner": 0.0011
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.9392,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.7791,
+        "visual_score": 0.7,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.9209,
+        "confirmation_bonus": 0.1441,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: banking/financial_login_attempt, banking/financial_login_attempt, login_page_visible",
+          "Visual analysis: phishing_page",
+          "Cross-modal confirmation boost: +14%",
+          "DS evidence: Bel=0.86, Pl=0.86, uncertainty=0.00, conflict=0.35"
+        ]
+      }
+    },
+    {
+      "timestamp": 7.033333333333333,
+      "timestamp_formatted": "00:07",
+      "content_type": "banking (PayPal)",
+      "is_safe": false,
+      "threats": [
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal not secure http:/ / paypa becure tk/login",
+          "confidence": 0.8999999999999999,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "banking/financial_login_attempt",
+          "category": "data_theft",
+          "severity": "high",
+          "description": "Financial account access - verify legitimacy",
+          "matched_text": "paypal log in to your paypal account email phone number password",
+          "confidence": 0.8999999999999999,
+          "mitre_technique": "T1078"
+        },
+        {
+          "type": "login_page_visible",
+          "category": "insider_threat",
+          "severity": "info",
+          "description": "Login page visible - normal activity unless combined with failures",
+          "matched_text": "log in to your",
+          "confidence": 0.75,
+          "mitre_technique": ""
+        }
+      ],
+      "caption": "\u26a0\ufe0f SUSPICIOUS ACTIVITY at 00:07. Observed indicators may suggest Banking/Financial Login Attempt activity in banking (PayPal). Pattern observed: 'paypal not secure http:/ / paypa becure tk/login'. Technique reference: T1078. Confidence: 89%. Further investigation recommended.",
+      "evidence_markers": [
+        "Pattern: paypal not secure http:/ / paypa becure tk/login",
+        "MITRE: T1078",
+        "Pattern: paypal log in to your paypal account email phone n",
+        "MITRE: T1078",
+        "Pattern: log in to your"
+      ],
+      "visual_classification": {
+        "scene_type": "phishing_page",
+        "threat_level": "high",
+        "confidence": 1.0,
+        "description": "Potential phishing page layout detected",
+        "top_scores": {
+          "phishing_page": 0.7798,
+          "login_page": 0.0815,
+          "ransomware_screen": 0.0117,
+          "dark_web": 0.0016,
+          "network_scanner": 0.0011
+        }
+      },
+      "behavioral_actions": null,
+      "fused_assessment": {
+        "fused_threat_score": 0.9392,
+        "fused_confidence": 1.0,
+        "risk_level": "critical",
+        "ocr_score": 0.7791,
+        "visual_score": 0.7,
+        "behavioral_score": 0.0,
+        "modality_agreement": 0.9209,
+        "confirmation_bonus": 0.1441,
+        "explanation": "Multiple analysis channels agree on threat assessment.",
+        "contributing_factors": [
+          "Text analysis detected: banking/financial_login_attempt, banking/financial_login_attempt, login_page_visible",
+          "Visual analysis: phishing_page",
+          "Cross-modal confirmation boost: +14%",
+          "DS evidence: Bel=0.86, Pl=0.86, uncertainty=0.00, conflict=0.35"
+        ]
+      }
+    }
+  ],
+  "critical_findings": [],
+  "recommendations": [
+    "MEDIUM: Phishing content detected. Verify all URLs and sender addresses before clicking links.",
+    "HIGH: Data exfiltration indicators found. Audit sensitive data access and review outbound traffic."
+  ],
+  "behavioral_analysis": {
+    "total_actions_detected": 2,
+    "unique_action_types": 1,
+    "action_breakdown": {
+      "normal_browsing": 2
+    },
+    "sequences_detected": 0,
+    "sequences": [],
+    "behavioral_threat_score": 0.0
+  },
+  "multimodal_fusion": {
+    "overall_risk_level": "critical",
+    "overall_risk_score": 0.9147,
+    "fused_confidence": 0.9387,
+    "modality_contributions": {
+      "ocr": 0.8131,
+      "visual": 0.4132,
+      "behavioral": 0.0
+    },
+    "modality_agreement": 0.4605,
+    "attack_sequences_detected": 0,
+    "visual_threats_detected": 2,
+    "text_threats_detected": 4,
+    "fusion_summary": "Multi-modal fusion analysis detected CRITICAL risk level (score: 91%) across 4 frames. 4 frames flagged as suspicious. Contributing signals: text patterns (81%), visual analysis (41%).",
+    "modality_details": {
+      "ocr_weight": 0.5,
+      "visual_weight": 0.25,
+      "behavioral_weight": 0.25,
+      "fusion_strategy": "attention_fusion",
+      "behavioral_boost": 0.0,
+      "novelty_features": true
+    }
+  }
+}
